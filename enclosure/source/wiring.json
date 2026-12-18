@@ -1,0 +1,3167 @@
+{
+ "bilesen": {
+  "CN8": {
+   "ad": "EasyPIC PORTA (CN8)",
+   "tur": "idc",
+   "kaynak": "EasyPIC5 kılavuzu Şekil 46 + kart üstü baskı",
+   "satirlar": [
+    [
+     "RA0",
+     "RA1"
+    ],
+    [
+     "RA2",
+     "RA3"
+    ],
+    [
+     "RA4",
+     "RA5"
+    ],
+    [
+     "RA6",
+     "RA7"
+    ],
+    [
+     "VCC",
+     "GND"
+    ]
+   ],
+   "not": "Kartın sağ kenarındaki 2x5 erkek pin. Üstten bakış, kart yazıları okunur yönde. Sağ sütun (tek numaralar ve GND) kart kenarına yakın olan."
+  },
+  "CN9": {
+   "ad": "EasyPIC PORTB (CN9)",
+   "tur": "idc",
+   "kaynak": "EasyPIC5 kılavuzu Şekil 46 + kart üstü baskı",
+   "satirlar": [
+    [
+     "RB0",
+     "RB1"
+    ],
+    [
+     "RB2",
+     "RB3"
+    ],
+    [
+     "RB4",
+     "RB5"
+    ],
+    [
+     "RB6",
+     "RB7"
+    ],
+    [
+     "VCC",
+     "GND"
+    ]
+   ],
+   "not": "Kartın sağ kenarındaki 2x5 erkek pin. Üstten bakış, kart yazıları okunur yönde. Sağ sütun (tek numaralar ve GND) kart kenarına yakın olan."
+  },
+  "CN10": {
+   "ad": "EasyPIC PORTC (CN10)",
+   "tur": "idc",
+   "kaynak": "EasyPIC5 kılavuzu Şekil 46 + kart üstü baskı",
+   "satirlar": [
+    [
+     "RC0",
+     "RC1"
+    ],
+    [
+     "RC2",
+     "RC3"
+    ],
+    [
+     "RC4",
+     "RC5"
+    ],
+    [
+     "RC6",
+     "RC7"
+    ],
+    [
+     "VCC",
+     "GND"
+    ]
+   ],
+   "not": "Kartın sağ kenarındaki 2x5 erkek pin. Üstten bakış, kart yazıları okunur yönde. Sağ sütun (tek numaralar ve GND) kart kenarına yakın olan."
+  },
+  "CN11": {
+   "ad": "EasyPIC PORTD (CN11)",
+   "tur": "idc",
+   "kaynak": "EasyPIC5 kılavuzu Şekil 46 + kart üstü baskı",
+   "satirlar": [
+    [
+     "RD0",
+     "RD1"
+    ],
+    [
+     "RD2",
+     "RD3"
+    ],
+    [
+     "RD4",
+     "RD5"
+    ],
+    [
+     "RD6",
+     "RD7"
+    ],
+    [
+     "VCC",
+     "GND"
+    ]
+   ],
+   "not": "Kartın sağ kenarındaki 2x5 erkek pin. Üstten bakış, kart yazıları okunur yönde. Sağ sütun (tek numaralar ve GND) kart kenarına yakın olan."
+  },
+  "PCF1": {
+   "ad": "PCF8574 #1 (0x20, girişler)",
+   "tur": "pcf",
+   "adres": "0x20",
+   "dip": "A2=0 A1=0 A0=0",
+   "ust": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "INT"
+   ],
+   "yan": [
+    "VCC",
+    "GND",
+    "SDA",
+    "SCL"
+   ],
+   "not": "Bileşen yüzü yukarıda, 4'lü açılı pinler solda: 9'lu başlık soldan sağa P0…P7, INT; 4'lü başlık yukarıdan aşağı VCC, GND, SDA, SCL (kartın arka yüzündeki yazılarla doğrulandı)."
+  },
+  "PCF2": {
+   "ad": "PCF8574 #2 (0x21, durum LED'leri)",
+   "tur": "pcf",
+   "adres": "0x21",
+   "dip": "A2=0 A1=0 A0=1",
+   "ust": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "INT"
+   ],
+   "yan": [
+    "VCC",
+    "GND",
+    "SDA",
+    "SCL"
+   ],
+   "not": "PCF #1 ile aynı düzen. INT boş kalır."
+  },
+  "LCD": {
+   "ad": "20x4 LCD backpack (0x27)",
+   "tur": "sira",
+   "pinler": [
+    "GND",
+    "VCC",
+    "SDA",
+    "SCL"
+   ],
+   "not": "LCD arkadan bakış, backpack sağ üstte: 4'lü başlık yukarıdan aşağı GND, VCC, SDA, SCL."
+  },
+  "BUZ": {
+   "ad": "MH-FMD buzzer (RC2)",
+   "tur": "sira",
+   "pinler": [
+    "GND",
+    "I/O",
+    "VCC"
+   ],
+   "not": "Bileşen yüzü yukarıda, pinler sağda: yukarıdan aşağı GND, I/O, VCC. LOW = ses."
+  },
+  "R5V": {
+   "ad": "PAK +5V hattı (G satırı)",
+   "tur": "ray",
+   "pinler": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16"
+   ],
+   "not": "PAK'ta G1-G16 dişi header; alttan çıplak telle hepsi birbirine bağlı. Her 5V ucu kendi deliğine."
+  },
+  "RGND": {
+   "ad": "PAK GND hattı (E satırı)",
+   "tur": "ray",
+   "pinler": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22",
+    "E23",
+    "E24"
+   ],
+   "yedek": [
+    "E12",
+    "E13",
+    "E14",
+    "E15"
+   ],
+   "not": "PAK'ta E1-E24 dişi header; alttan çıplak telle hepsi birbirine bağlı. E12-E15 yedek GND."
+  },
+  "RSDA": {
+   "ad": "PAK SDA hattı (C1-C4)",
+   "tur": "ray",
+   "pinler": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ],
+   "not": "Dişi header, alttan birbirine bağlı."
+  },
+  "RSCL": {
+   "ad": "PAK SCL hattı (C6-C9)",
+   "tur": "ray",
+   "pinler": [
+    "C6",
+    "C7",
+    "C8",
+    "C9"
+   ],
+   "not": "Dişi header, alttan birbirine bağlı."
+  },
+  "PAKJ": {
+   "ad": "PAK J satırı (EasyPIC tarafı)",
+   "tur": "sira",
+   "pinler": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "J8",
+    "J9",
+    "J10",
+    "J11",
+    "J12",
+    "J13",
+    "J14",
+    "J15",
+    "J16",
+    "J17",
+    "J18"
+   ],
+   "adlar": [
+    "RA0",
+    "RA1",
+    "RA3",
+    "RB0",
+    "RB1",
+    "RB2",
+    "RB3",
+    "RB4",
+    "RB5",
+    "RC2",
+    "RD0",
+    "RD1",
+    "RD2",
+    "RD3",
+    "RD4",
+    "RD5",
+    "RD6",
+    "RD7"
+   ],
+   "not": "Dişi header. J1-J18 soldan sağa RA0, RA1, RA3, RB0-RB5, RC2, RD0-RD7. EasyPIC'ten gelen jumperın erkek ucu buraya."
+  },
+  "PAKI": {
+   "ad": "PAK I satırı (modül tarafı)",
+   "tur": "sira",
+   "pinler": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I8",
+    "I9",
+    "I10",
+    "I11",
+    "I12",
+    "I13",
+    "I14",
+    "I15",
+    "I16",
+    "I17",
+    "I18"
+   ],
+   "adlar": [
+    "RA0",
+    "RA1",
+    "RA3",
+    "RB0",
+    "RB1",
+    "RB2",
+    "RB3",
+    "RB4",
+    "RB5",
+    "RC2",
+    "RD0",
+    "RD1",
+    "RD2",
+    "RD3",
+    "RD4",
+    "RD5",
+    "RD6",
+    "RD7"
+   ],
+   "not": "Dişi header. Her I deliği hemen üstündeki J ile alttan köprülü (aynı PIC pini). Modül kablosunun erkek ucu buraya."
+  },
+  "GX12": {
+   "ad": "GX12 soket (arka duvar)",
+   "tur": "sira",
+   "pinler": [
+    "1",
+    "2",
+    "3"
+   ],
+   "not": "Numaralar soketin plastiğinde yazılı. 1 = PIC TX, 2 = PIC RX, 3 = GND."
+  },
+  "KAB": {
+   "ad": "Kablo modülü kartı",
+   "tur": "sira",
+   "pinler": [
+    "K1",
+    "K2",
+    "K3",
+    "K4",
+    "K5",
+    "K6",
+    "5V",
+    "GND"
+   ],
+   "not": "Kablo modülü kartının altındaki lehim noktaları."
+  },
+  "SIM": {
+   "ad": "Simon modülü",
+   "tur": "modul",
+   "pinler": [
+    "K-anahtar",
+    "Y-anahtar",
+    "M-anahtar",
+    "S-anahtar",
+    "K-LED+",
+    "Y-LED+",
+    "M-LED+",
+    "S-LED+",
+    "K-GND (anahtarın diğer ucu + LED−)",
+    "Y-GND (anahtarın diğer ucu + LED−)",
+    "M-GND (anahtarın diğer ucu + LED−)",
+    "S-GND (anahtarın diğer ucu + LED−)",
+    "Kırmızı LED anot (470 Ω)",
+    "Yeşil LED anot (470 Ω)",
+    "Kırmızı LED katot",
+    "Yeşil LED katot"
+   ]
+  },
+  "BTN": {
+   "ad": "Büyük Buton modülü",
+   "tur": "modul",
+   "pinler": [
+    "NO",
+    "COM",
+    "LED+",
+    "LED−",
+    "Şerit R+",
+    "Şerit G+",
+    "Şerit B+",
+    "Şerit R−",
+    "Şerit G−",
+    "Şerit B−",
+    "Kırmızı LED anot (470 Ω)",
+    "Yeşil LED anot (470 Ω)",
+    "Kırmızı LED katot",
+    "Yeşil LED katot"
+   ]
+  },
+  "POT": {
+   "ad": "Üçlü Pot modülü",
+   "tur": "modul",
+   "pinler": [
+    "Pot1 orta",
+    "Pot2 orta",
+    "Pot3 orta",
+    "Pot1 5V ucu",
+    "Pot2 5V ucu",
+    "Pot3 5V ucu",
+    "Pot1 GND ucu",
+    "Pot2 GND ucu",
+    "Pot3 GND ucu",
+    "Onay",
+    "Onay GND ucu",
+    "Onay pull-up (10 kΩ)",
+    "Kırmızı LED anot (470 Ω)",
+    "Yeşil LED anot (470 Ω)",
+    "Kırmızı LED katot",
+    "Yeşil LED katot"
+   ]
+  },
+  "KABM": {
+   "ad": "Kablo modülü durum LED'leri",
+   "tur": "modul",
+   "pinler": [
+    "Kırmızı LED katot",
+    "Yeşil LED katot"
+   ]
+  }
+ },
+ "kablo": [
+  {
+   "id": "P1a",
+   "adim": 2,
+   "a": {
+    "c": "PCF1",
+    "p": "VCC",
+    "lehim": false
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G2",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P1b",
+   "adim": 2,
+   "a": {
+    "c": "PCF1",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E3",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P1c",
+   "adim": 2,
+   "a": {
+    "c": "PCF1",
+    "p": "SDA",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSDA",
+    "p": "C2",
+    "lehim": false
+   },
+   "renk": "yeşil",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P1d",
+   "adim": 2,
+   "a": {
+    "c": "PCF1",
+    "p": "SCL",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSCL",
+    "p": "C7",
+    "lehim": false
+   },
+   "renk": "sarı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P2a",
+   "adim": 2,
+   "a": {
+    "c": "PCF2",
+    "p": "VCC",
+    "lehim": false
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G3",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P2b",
+   "adim": 2,
+   "a": {
+    "c": "PCF2",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E4",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P2c",
+   "adim": 2,
+   "a": {
+    "c": "PCF2",
+    "p": "SDA",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSDA",
+    "p": "C3",
+    "lehim": false
+   },
+   "renk": "yeşil",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "P2d",
+   "adim": 2,
+   "a": {
+    "c": "PCF2",
+    "p": "SCL",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSCL",
+    "p": "C8",
+    "lehim": false
+   },
+   "renk": "sarı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "L1",
+   "adim": 2,
+   "a": {
+    "c": "LCD",
+    "p": "VCC",
+    "lehim": false
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G4",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "L2",
+   "adim": 2,
+   "a": {
+    "c": "LCD",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E5",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "L3",
+   "adim": 2,
+   "a": {
+    "c": "LCD",
+    "p": "SDA",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSDA",
+    "p": "C4",
+    "lehim": false
+   },
+   "renk": "yeşil",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "L4",
+   "adim": 2,
+   "a": {
+    "c": "LCD",
+    "p": "SCL",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSCL",
+    "p": "C9",
+    "lehim": false
+   },
+   "renk": "sarı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "Z1",
+   "adim": 2,
+   "a": {
+    "c": "BUZ",
+    "p": "VCC",
+    "lehim": false
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G5",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "Z2",
+   "adim": 2,
+   "a": {
+    "c": "BUZ",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E6",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "Z3",
+   "adim": 2,
+   "a": {
+    "c": "BUZ",
+    "p": "I/O",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I10",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "Buzzer I/O; LOW = ses",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "N1",
+   "adim": 2,
+   "a": {
+    "c": "PCF1",
+    "p": "INT",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I4",
+    "lehim": false
+   },
+   "renk": "beyaz",
+   "ara": "",
+   "not": "Kablo/onay değişince kesme",
+   "gerekli_mm": 100,
+   "tip": "hazir",
+   "boy": 20,
+   "jumper": "20 cm dişi-erkek jumper",
+   "simdi": true
+  },
+  {
+   "id": "K1",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K1",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P0",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 1 (kırmızı)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K2",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K2",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P1",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 2 (mavi)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K3",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K3",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P2",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 3 (sarı)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K4",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K4",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P3",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 4 (beyaz)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K5",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K5",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P4",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 5 (mavi)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K6",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "K6",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P5",
+    "lehim": false
+   },
+   "renk": "gri",
+   "ara": "",
+   "not": "Kablo 6 (siyah)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K7",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "5V",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G6",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "Kablo kartının 5V hattı (pull-up ve durum LED'leri)",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "K8",
+   "adim": 3,
+   "a": {
+    "c": "KAB",
+    "p": "GND",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E7",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Kablo kartının GND hattı",
+   "gerekli_mm": 300,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "KL1",
+   "adim": 3,
+   "a": {
+    "c": "KABM",
+    "p": "Kırmızı LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P0",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "KL2",
+   "adim": 3,
+   "a": {
+    "c": "KABM",
+    "p": "Yeşil LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P1",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 150,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S1",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "K-anahtar",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I5",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "kırmızı buton anahtarı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S5",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "K-LED+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I11",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "kırmızı buton ışığı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S2",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Y-anahtar",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I6",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "yeşil buton anahtarı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S6",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Y-LED+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I12",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "yeşil buton ışığı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S3",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "M-anahtar",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I7",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "mavi buton anahtarı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S7",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "M-LED+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I13",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "mavi buton ışığı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S4",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "S-anahtar",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I8",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "sarı buton anahtarı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "S8",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "S-LED+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I14",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "sarı buton ışığı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SG1",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "K-GND (anahtarın diğer ucu + LED−)",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E8",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Butonun ikinci anahtar bacağı ile LED(−) bacağı birlikte bu tek kabloya (basılınca PIC pini GND'ye çekilir)",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SG2",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Y-GND (anahtarın diğer ucu + LED−)",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E9",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Butonun ikinci anahtar bacağı ile LED(−) bacağı birlikte bu tek kabloya (basılınca PIC pini GND'ye çekilir)",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SG3",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "M-GND (anahtarın diğer ucu + LED−)",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E10",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Butonun ikinci anahtar bacağı ile LED(−) bacağı birlikte bu tek kabloya (basılınca PIC pini GND'ye çekilir)",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SG4",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "S-GND (anahtarın diğer ucu + LED−)",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E11",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Butonun ikinci anahtar bacağı ile LED(−) bacağı birlikte bu tek kabloya (basılınca PIC pini GND'ye çekilir)",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SV1",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Kırmızı LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G7",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SV2",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Yeşil LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G8",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SL1",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Kırmızı LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P2",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "SL2",
+   "adim": 3,
+   "a": {
+    "c": "SIM",
+    "p": "Yeşil LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P3",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "B1",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "NO",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I9",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "Arcade mikroswitch NO",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "B2",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "LED+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I15",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "Butonun 220 Ω'u içinde, ek direnç yok",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "B3",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit R+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I16",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Şerit kırmızı",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "B4",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit G+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I17",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Şerit yeşil",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "B5",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit B+",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I18",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Şerit mavi",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BG1",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "COM",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E16",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Arcade mikroswitch COM",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BG2",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "LED−",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E17",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "Arcade LED (−)",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BG3",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit R−",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E18",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BG4",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit G−",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E19",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BG5",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Şerit B−",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E20",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BV1",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Kırmızı LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G9",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BV2",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Yeşil LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G10",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm erkek-erkek jumper; bir ucu kesilir, erkek ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BL1",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Kırmızı LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P6",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "BL2",
+   "adim": 3,
+   "a": {
+    "c": "BTN",
+    "p": "Yeşil LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P7",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  },
+  {
+   "id": "T1",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot1 orta",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I1",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "AN0; menüde süre",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV1",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot1 5V ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G11",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TG1",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot1 GND ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E21",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "T2",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot2 orta",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I2",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "AN1; menüde zorluk",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV2",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot2 5V ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G12",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TG2",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot2 GND ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E22",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "T3",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot3 orta",
+    "lehim": true
+   },
+   "b": {
+    "c": "PAKI",
+    "p": "I3",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "AN3",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV3",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot3 5V ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G13",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TG3",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Pot3 GND ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E23",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "T4",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Onay",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF1",
+    "p": "P6",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "Onay düğmesi; 10 kΩ pull-up TV4 ile 5V'a",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV4",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Onay pull-up (10 kΩ)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G14",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "10 kΩ (onay ucunda)",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TG4",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Onay GND ucu",
+    "lehim": true
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E24",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV5",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Kırmızı LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G15",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "TV6",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Yeşil LED anot (470 Ω)",
+    "lehim": true
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G16",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "470 Ω (LED bacağında)",
+   "not": "Durum LED'i",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper; dişi ucu kesilir, erkek ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "PL1",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Kırmızı LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P4",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "PL2",
+   "adim": 3,
+   "a": {
+    "c": "POT",
+    "p": "Yeşil LED katot",
+    "lehim": true
+   },
+   "b": {
+    "c": "PCF2",
+    "p": "P5",
+    "lehim": false
+   },
+   "renk": "mavi",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "G1",
+   "adim": 4,
+   "a": {
+    "c": "CN10",
+    "p": "VCC",
+    "lehim": false
+   },
+   "b": {
+    "c": "R5V",
+    "p": "G1",
+    "lehim": false
+   },
+   "renk": "kırmızı",
+   "ara": "",
+   "not": "Tüm panelin 5 V beslemesi",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "G2",
+   "adim": 4,
+   "a": {
+    "c": "CN10",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E1",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "G3",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "RGND",
+    "p": "E2",
+    "lehim": false
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "İkinci GND yolu",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "I1",
+   "adim": 4,
+   "a": {
+    "c": "CN10",
+    "p": "RC3",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSCL",
+    "p": "C6",
+    "lehim": false
+   },
+   "renk": "sarı",
+   "ara": "",
+   "not": "I2C SCL",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "I2",
+   "adim": 4,
+   "a": {
+    "c": "CN10",
+    "p": "RC4",
+    "lehim": false
+   },
+   "b": {
+    "c": "RSDA",
+    "p": "C1",
+    "lehim": false
+   },
+   "renk": "yeşil",
+   "ara": "",
+   "not": "I2C SDA",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XA0",
+   "adim": 4,
+   "a": {
+    "c": "CN8",
+    "p": "RA0",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J1",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "RA0",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XA1",
+   "adim": 4,
+   "a": {
+    "c": "CN8",
+    "p": "RA1",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J2",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "RA1",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XA3",
+   "adim": 4,
+   "a": {
+    "c": "CN8",
+    "p": "RA3",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J3",
+    "lehim": false
+   },
+   "renk": "kahverengi",
+   "ara": "",
+   "not": "RA3",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB0",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB0",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J4",
+    "lehim": false
+   },
+   "renk": "beyaz",
+   "ara": "",
+   "not": "RB0",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB1",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB1",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J5",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "RB1",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB2",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB2",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J6",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "RB2",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB3",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB3",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J7",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "RB3",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB4",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB4",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J8",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "RB4",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XB5",
+   "adim": 4,
+   "a": {
+    "c": "CN9",
+    "p": "RB5",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J9",
+    "lehim": false
+   },
+   "renk": "mor",
+   "ara": "",
+   "not": "RB5",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XC2",
+   "adim": 4,
+   "a": {
+    "c": "CN10",
+    "p": "RC2",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J10",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RC2",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD0",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD0",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J11",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD0",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD1",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD1",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J12",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD1",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD2",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD2",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J13",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD2",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD3",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD3",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J14",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD3",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD4",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD4",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J15",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD4",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD5",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD5",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J16",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD5",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD6",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD6",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J17",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD6",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "XD7",
+   "adim": 4,
+   "a": {
+    "c": "CN11",
+    "p": "RD7",
+    "lehim": false
+   },
+   "b": {
+    "c": "PAKJ",
+    "p": "J18",
+    "lehim": false
+   },
+   "renk": "turuncu",
+   "ara": "",
+   "not": "RD7",
+   "gerekli_mm": 300,
+   "tip": "hazir",
+   "boy": 30,
+   "jumper": "30 cm dişi-erkek jumper",
+   "simdi": false
+  },
+  {
+   "id": "U1",
+   "adim": 5,
+   "a": {
+    "c": "CN10",
+    "p": "RC6",
+    "lehim": false
+   },
+   "b": {
+    "c": "GX12",
+    "p": "1",
+    "lehim": true
+   },
+   "renk": "beyaz",
+   "ara": "",
+   "not": "PIC TX → Pi",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "U2",
+   "adim": 5,
+   "a": {
+    "c": "CN10",
+    "p": "RC7",
+    "lehim": false
+   },
+   "b": {
+    "c": "GX12",
+    "p": "2",
+    "lehim": true
+   },
+   "renk": "beyaz",
+   "ara": "",
+   "not": "PIC RX ← Pi",
+   "gerekli_mm": 250,
+   "tip": "lehimli",
+   "boy": 30,
+   "jumper": "30 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": false
+  },
+  {
+   "id": "U3",
+   "adim": 5,
+   "a": {
+    "c": "CN8",
+    "p": "GND",
+    "lehim": false
+   },
+   "b": {
+    "c": "GX12",
+    "p": "3",
+    "lehim": true
+   },
+   "renk": "siyah",
+   "ara": "",
+   "not": "",
+   "gerekli_mm": 200,
+   "tip": "lehimli",
+   "boy": 20,
+   "jumper": "20 cm dişi-dişi jumper; bir ucu kesilir, dişi ucu kalır",
+   "simdi": true
+  }
+ ],
+ "adim": {
+  "2": "Panel ana kartı (PAK): PCF'ler, LCD, buzzer",
+  "3": "Modül kabloları (panel içinde, lehimli)",
+  "4": "Panel ↔ EasyPIC jumperları",
+  "5": "UART (GX12)"
+ },
+ "ici": {
+  "PAK": [
+   "PCF DIP anahtarlarını yapıştırmadan önce ayarla: #1 = 0 0 0 (0x20), #2 = yalnızca A0 = 1 (0x21).",
+   "Pertinakstaki bütün bağlantı noktaları DİŞİ header: EasyPIC'ten, PCF'lerden, LCD'den, buzzer'dan ve modüllerden gelen kabloların ERKEK ucu takılır. Delik delik harita aşağıda.",
+   "PCF #1, PCF #2 ve buzzer'ı köpük bantla PAK plakasına yapıştır; pertinaksı plakaya köşe deliklerinden kablo bağıyla bağla."
+  ],
+  "KAB": [
+   "Oyun kabloları: 6 adet 20 cm erkek-dişi jumper (renk sırası yukarıdan aşağı kırmızı, mavi, sarı, beyaz, mavi, siyah). Her birini tam ortasından kes.",
+   "Her kablonun DİŞİ yarısını paneldeki sol delikten, ERKEK yarısını aynı hizadaki sağ delikten aşağı geçir. Dupont uçları panelin üstünde kalır ve ortada birbirine takılır.",
+   "Panelin altında tek bir 2 x 8 cm pertinaks; delik delik aşağıdaki haritada.",
+   "Pertinaksı panelin altına çift taraflı köpük bantla yapıştır; kablolar deliklerden geçerken gergin olmasın.",
+   "Durum LED'leri: karttaki H9'dan gelen 5V → 470 Ω → LED anodu (uzun bacak); katotlar KL1/KL2 kablolarına.",
+   "Çalışma: iki uç birbirine takılıyken PCF pini GND'ye bağlı (kablo sağlam). Uçlar ayrılınca 10 kΩ pini 5V'a çeker (kablo kesildi)."
+  ],
+  "SIM": [
+   "Her uç kendi kablosuyla PAK'a gider (modülde ortak hat yok). Kablonun modül ucunu kesip lehimle, makaronla kapat; diğer ucu erkek (PAK'taki dişi headera takılır) ya da dişi (PCF #2'nin pinine takılır) kalır.",
+   "Her ışıklı R16 buton 3 kablo alır: anahtarın bir bacağı → S1…S4 (mor, PIC); LED(+) bacağına 470 Ω, direncin ucu → S5…S8 (turuncu, PIC); anahtarın diğer bacağı ile LED(−) birlikte → SG1…SG4 (tek siyah, GND). Basılınca PIC pini GND'ye çekilir (firmware dahili pull-up kullanır; anahtar 5V'a bağlanırsa çalışmaz).",
+   "Durum LED'leri butonlardan AYRI: hücrenin sağ üst köşesindeki iki 5 mm LED (kırmızı = hata, yeşil = modül çözüldü). Her biri 2 kablo alır: anot (uzun bacak) → 470 Ω → SV1/SV2 (5V); katot (kısa bacak) → SL1/SL2 (PCF #2).",
+   "Toplam: 4 buton x 3 kablo = 12, durum LED'leri 2 x 2 = 4; hepsi 16 kablo (4 GND, 2 adet 5V, 8 PIC, 2 PCF).",
+   "Yerleşim (rehberle aynı): mavi üstte, kırmızı solda, sarı sağda, yeşil altta."
+  ],
+  "BTN": [
+   "Her uç kendi kablosuyla PAK'a gider.",
+   "Arcade mikroswitch: NO → B1 (PIC), COM → BG1 (GND). NC boş.",
+   "Arcade LED: (+) (kasanın büyük tarafı) → B2; (−) → BG2 (GND). Butonun içinde 220 Ω var, ek direnç yok.",
+   "Şerit LED'leri: her birinin anoduna 470 Ω, direncin diğer ucu B3/B4/B5; katotlar BG3/BG4/BG5 (GND).",
+   "Durum LED'leri: anoda 470 Ω, direnç ucu BV1/BV2 (5V); katot BL1/BL2 (PCF #2).",
+   "Toplam: 5 GND, 2 adet 5V, 5 PIC kablosu, 2 PCF kablosu."
+  ],
+  "POT": [
+   "Her uç kendi kablosuyla PAK'a gider.",
+   "Her pot: bir dış uç TV1/TV2/TV3 (5V), diğer dış uç TG1/TG2/TG3 (GND), orta uç T1/T2/T3 (PIC).",
+   "Yerleşim Simon gibi: P1 solda, P2 üstte, P3 sağda, onay düğmesi altta. Potu panele ayakları öne (oyuncuya) bakacak şekilde tak; yan tırnağı paneldeki küçük yuvaya otursun (gövde dönmez).",
+   "Topuz (MF-A03) vidalı: potu sonuna kadar saat yönünün tersine çevir, topuzun beyaz çizgisini kadrandaki 0'ın solundaki ilk çizgiye getir ve vidayı sık.",
+   "Yön testi: menüde pot 1'i saat yönünde çevir, süre artmalı. Azalıyorsa o potun TV ve TG kablolarını yer değiştir.",
+   "Onay düğmesi: bir ucu T4 (PCF #1 P6) kablosuna ve 10 kΩ'un bir bacağına; 10 kΩ'un diğer bacağı TV4 (5V). Düğmenin diğer ucu TG4 (GND).",
+   "Durum LED'leri: anoda 470 Ω, direnç ucu TV5/TV6 (5V); katot PL1/PL2 (PCF #2).",
+   "Toplam: 4 GND, 6 adet 5V, 3 PIC kablosu, 3 PCF kablosu."
+  ]
+ },
+ "easypic": [
+  [
+   "SW1–SW5",
+   "Hepsi OFF",
+   "Kart üstü pull-up/pull-down dirençleri butonları ve pot okumasını bozmasın"
+  ],
+  [
+   "SW6",
+   "1–8 hepsi OFF",
+   "Port LED'leri ve 7-segment kapalı"
+  ],
+  [
+   "SW7, SW8",
+   "Hepsi OFF",
+   "RS-232 hattı RC6/RC7'den ayrılsın"
+  ],
+  [
+   "SW9",
+   "1–6 OFF",
+   "Dokunmatik ve PS/2 RA0, RA1, RC0, RC1'den ayrılsın"
+  ],
+  [
+   "J15 ve J16",
+   "Jumper'ları ÇIKAR",
+   "Fotoğrafta takılı görünüyorlar: J15 kart potunu RA1'e (bizim Pot 2) bağlıyor"
+  ],
+  [
+   "J12",
+   "DISABLE (şu anki konum)",
+   "RC3/RC4 I2C için serbest"
+  ],
+  [
+   "J6",
+   "USB",
+   "Kart USB'den beslenir"
+  ],
+  [
+   "Güç anahtarı",
+   "ON'da bırak",
+   "Kutu USB fişi takılınca açılır"
+  ]
+ ],
+ "kart": {
+  "PAK": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 436\" class=\"kart\" font-family=\"Arial\"><rect x=\"33.0\" y=\"71.0\" width=\"624\" height=\"260\" rx=\"6\" fill=\"#1f6f3f\"/><text x=\"33.0\" y=\"18\" font-size=\"14\" font-weight=\"bold\">PAK: 3 x 7 cm, harflerin okunduğu yüz (A altta, 1 solda). Bütün kareler DİŞİ header.</text><text x=\"19.0\" y=\"322\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"19.0\" y=\"296\" font-size=\"11\" text-anchor=\"middle\">B</text><text x=\"19.0\" y=\"270\" font-size=\"11\" text-anchor=\"middle\">C</text><text x=\"19.0\" y=\"244\" font-size=\"11\" text-anchor=\"middle\">D</text><text x=\"19.0\" y=\"218\" font-size=\"11\" text-anchor=\"middle\">E</text><text x=\"19.0\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">F</text><text x=\"19.0\" y=\"166\" font-size=\"11\" text-anchor=\"middle\">G</text><text x=\"19.0\" y=\"140\" font-size=\"11\" text-anchor=\"middle\">H</text><text x=\"19.0\" y=\"114\" font-size=\"11\" text-anchor=\"middle\">I</text><text x=\"19.0\" y=\"88\" font-size=\"11\" text-anchor=\"middle\">J</text><text x=\"46\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">1</text><circle cx=\"46\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"72\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">2</text><circle cx=\"72\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"98\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">3</text><circle cx=\"98\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"124\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">4</text><circle cx=\"124\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"150\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">5</text><circle cx=\"150\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"176\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">6</text><circle cx=\"176\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"202\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">7</text><circle cx=\"202\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"228\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">8</text><circle cx=\"228\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"254\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">9</text><circle cx=\"254\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"280\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">10</text><circle cx=\"280\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"306\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">11</text><circle cx=\"306\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"332\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">12</text><circle cx=\"332\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"358\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">13</text><circle cx=\"358\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"384\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">14</text><circle cx=\"384\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"410\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">15</text><circle cx=\"410\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"436\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">16</text><circle cx=\"436\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"462\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">17</text><circle cx=\"462\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"488\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">18</text><circle cx=\"488\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"514\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">19</text><circle cx=\"514\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"540\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">20</text><circle cx=\"540\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"566\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">21</text><circle cx=\"566\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"592\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">22</text><circle cx=\"592\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"618\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">23</text><circle cx=\"618\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"644\" y=\"345.0\" font-size=\"10\" text-anchor=\"middle\">24</text><circle cx=\"644\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"240\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"266\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"292\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"318\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><line x1=\"46\" y1=\"84\" x2=\"46\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"72\" y1=\"84\" x2=\"72\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"98\" y1=\"84\" x2=\"98\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"124\" y1=\"84\" x2=\"124\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"150\" y1=\"84\" x2=\"150\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"176\" y1=\"84\" x2=\"176\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"202\" y1=\"84\" x2=\"202\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"228\" y1=\"84\" x2=\"228\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"254\" y1=\"84\" x2=\"254\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"280\" y1=\"84\" x2=\"280\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"306\" y1=\"84\" x2=\"306\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"332\" y1=\"84\" x2=\"332\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"358\" y1=\"84\" x2=\"358\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"384\" y1=\"84\" x2=\"384\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"410\" y1=\"84\" x2=\"410\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"436\" y1=\"84\" x2=\"436\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"462\" y1=\"84\" x2=\"462\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"488\" y1=\"84\" x2=\"488\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"162\" x2=\"488\" y2=\"162\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"46\" y1=\"214\" x2=\"644\" y2=\"214\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"488\" y1=\"188\" x2=\"488\" y2=\"214\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"266\" x2=\"124\" y2=\"266\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"176\" y1=\"266\" x2=\"254\" y2=\"266\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"488\" y1=\"162\" x2=\"488\" y2=\"188\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"481.0\" y=\"170.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#e9a23b\"/><text x=\"488.0\" y=\"178.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"start\" dx=\"7\">100 nF</text><rect x=\"39\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"44\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"46\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 46 74)\">RA0</text><rect x=\"39\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"44\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"46\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">T1</text><rect x=\"65\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"70\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"72\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 72 74)\">RA1</text><rect x=\"65\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"70\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"72\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">T2</text><rect x=\"91\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"96\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"98\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 98 74)\">RA3</text><rect x=\"91\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"96\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"98\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">T3</text><rect x=\"117\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"122\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"124\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 124 74)\">RB0</text><rect x=\"117\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"122\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"124\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">N1</text><rect x=\"143\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"148\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"150\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 150 74)\">RB1</text><rect x=\"143\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"148\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"150\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S1</text><rect x=\"169\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"174\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"176\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 176 74)\">RB2</text><rect x=\"169\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"174\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"176\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S2</text><rect x=\"195\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"200\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"202\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 202 74)\">RB3</text><rect x=\"195\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"200\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"202\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S3</text><rect x=\"221\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"226\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"228\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 228 74)\">RB4</text><rect x=\"221\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"226\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"228\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S4</text><rect x=\"247\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"252\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"254\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 254 74)\">RB5</text><rect x=\"247\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"252\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"254\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">B1</text><rect x=\"273\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"278\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"280\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 280 74)\">RC2</text><rect x=\"273\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"278\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"280\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">Z3</text><rect x=\"299\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"304\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"306\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 306 74)\">RD0</text><rect x=\"299\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"304\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"306\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S5</text><rect x=\"325\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"330\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"332\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 332 74)\">RD1</text><rect x=\"325\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"330\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"332\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S6</text><rect x=\"351\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"356\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"358\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 358 74)\">RD2</text><rect x=\"351\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"356\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"358\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S7</text><rect x=\"377\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"382\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"384\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 384 74)\">RD3</text><rect x=\"377\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"382\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"384\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">S8</text><rect x=\"403\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"408\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"410\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 410 74)\">RD4</text><rect x=\"403\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"408\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"410\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">B2</text><rect x=\"429\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"434\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"436\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 436 74)\">RD5</text><rect x=\"429\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"434\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"436\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">B3</text><rect x=\"455\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"460\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"462\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 462 74)\">RD6</text><rect x=\"455\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"460\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"462\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">B4</text><rect x=\"481\" y=\"77\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"486\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"488\" y=\"74\" font-size=\"9\" text-anchor=\"start\" transform=\"rotate(-60 488 74)\">RD7</text><rect x=\"481\" y=\"103\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"486\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"488\" y=\"128\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">B5</text><rect x=\"507\" y=\"77\" width=\"14\" height=\"14\" fill=\"#555\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"512\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><rect x=\"533\" y=\"77\" width=\"14\" height=\"14\" fill=\"#555\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"538\" y=\"82\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><rect x=\"507\" y=\"103\" width=\"14\" height=\"14\" fill=\"#555\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"512\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><rect x=\"533\" y=\"103\" width=\"14\" height=\"14\" fill=\"#555\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"538\" y=\"108\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><rect x=\"39\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"44\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"46\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">G1</text><rect x=\"65\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"70\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"72\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P1a</text><rect x=\"91\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"96\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"98\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P2a</text><rect x=\"117\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"122\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"124\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">L1</text><rect x=\"143\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"148\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"150\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">Z1</text><rect x=\"169\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"174\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"176\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">K7</text><rect x=\"195\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"200\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"202\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SV1</text><rect x=\"221\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"226\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"228\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SV2</text><rect x=\"247\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"252\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"254\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BV1</text><rect x=\"273\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"278\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"280\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BV2</text><rect x=\"299\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"304\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"306\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV1</text><rect x=\"325\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"330\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"332\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV2</text><rect x=\"351\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"356\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"358\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV3</text><rect x=\"377\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"382\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"384\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV4</text><rect x=\"403\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"408\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"410\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV5</text><rect x=\"429\" y=\"155\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><rect x=\"434\" y=\"160\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"436\" y=\"180\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TV6</text><rect x=\"39\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"44\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"46\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">G2</text><rect x=\"65\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"70\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"72\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">G3</text><rect x=\"91\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"96\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"98\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P1b</text><rect x=\"117\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"122\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"124\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P2b</text><rect x=\"143\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"148\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"150\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">L2</text><rect x=\"169\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"174\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"176\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">Z2</text><rect x=\"195\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"200\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"202\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">K8</text><rect x=\"221\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"226\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"228\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SG1</text><rect x=\"247\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"252\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"254\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SG2</text><rect x=\"273\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"278\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"280\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SG3</text><rect x=\"299\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"304\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"306\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">SG4</text><rect x=\"325\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"330\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"332\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">yedek</text><rect x=\"351\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"356\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"358\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">yedek</text><rect x=\"377\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"382\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"384\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">yedek</text><rect x=\"403\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"408\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"410\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">yedek</text><rect x=\"429\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"434\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"436\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BG1</text><rect x=\"455\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"460\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"462\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BG2</text><rect x=\"481\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"486\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"488\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BG3</text><rect x=\"507\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"512\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"514\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BG4</text><rect x=\"533\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"538\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"540\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">BG5</text><rect x=\"559\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"564\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"566\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TG1</text><rect x=\"585\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"590\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"592\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TG2</text><rect x=\"611\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"616\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"618\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TG3</text><rect x=\"637\" y=\"207\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"642\" y=\"212\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"644\" y=\"232\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">TG4</text><rect x=\"39\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"44\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"46\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">I2</text><rect x=\"65\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"70\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"72\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P1c</text><rect x=\"91\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"96\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"98\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P2c</text><rect x=\"117\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"122\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"124\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">L3</text><rect x=\"169\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"174\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"176\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">I1</text><rect x=\"195\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"200\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"202\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P1d</text><rect x=\"221\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"226\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"228\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">P2d</text><rect x=\"247\" y=\"259\" width=\"14\" height=\"14\" fill=\"#111\" stroke=\"#ddd\" stroke-width=\"1\"/><rect x=\"252\" y=\"264\" width=\"4\" height=\"4\" fill=\"#000\" stroke=\"#999\" stroke-width=\"0.6\"/><text x=\"254\" y=\"284\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">L4</text><text x=\"566\" y=\"166\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">+5V (16)</text><text x=\"592\" y=\"192\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">GND (24)</text><text x=\"72\" y=\"296\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">SDA</text><text x=\"202\" y=\"296\" font-size=\"11\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">SCL</text><g font-size=\"10\" transform=\"translate(33.0,374)\"><rect x=\"0\" y=\"0\" width=\"12\" height=\"12\" fill=\"#111\" stroke=\"#ddd\"/><text x=\"16\" y=\"10\">dişi header (kablonun erkek ucu takılır)</text><circle cx=\"200\" cy=\"6\" r=\"6\" fill=\"#f07d00\" stroke=\"#fff\"/><text x=\"210\" y=\"10\">kablo lehim deliği (renk = kablo)</text><line x1=\"380\" y1=\"6\" x2=\"402\" y2=\"6\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-dasharray=\"3 2\"/><text x=\"406\" y=\"10\">alttan lehim köprüsü</text><line x1=\"520\" y1=\"6\" x2=\"542\" y2=\"6\" stroke=\"#d8d8d8\" stroke-width=\"7\"/><text x=\"546\" y=\"10\">alttan çıplak tel</text><circle cx=\"6\" cy=\"26\" r=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"16\" y=\"30\">oyun kablosunun kesik ucu</text><rect x=\"200\" y=\"20\" width=\"12\" height=\"12\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><text x=\"216\" y=\"30\">zaten lehimlediğin header</text></g></svg>",
+   "notlar": [
+    "Harita, kartın harf ve numaraların okunduğu yüzü. Headerları bu yüzden tak, alttan lehimle. Kenarlardaki oval pedler kullanılmıyor.",
+    "Bütün bağlantı noktaları dişi header: EasyPIC, PCF, LCD, buzzer ve modüllerden gelen kabloların ERKEK ucu takılır. Erkek header gerekmiyor.",
+    "J1-J18: EasyPIC tarafı (adları haritada). I1-I18: aynı PIC pininin modül tarafı. Her J ile hemen altındaki I'yı alttan köprüle. J19-J20 ve I19-I20 boş kalır (10'luk headerın artanı); köprülenmez.",
+    "G1-G16: +5V. G1'den G18'e alttan çıplak tel. E1-E24: GND (tam satır). E1'den E24'e alttan çıplak tel.",
+    "100 nF kondansatör: bacakları G18 ve F18'e; F18'i alttan E18'e köprüle.",
+    "C1-C4: SDA, C6-C9: SCL; ikisi alttan ayrı ayrı birleşir, C5 boş (SDA ile SCL birbirine değmez).",
+    "Zaten lehimlediklerin (haritada yeşil çerçeveli): I5-I9, I11-I20, G7-G16. Bunlar yeni düzende doğru yerde, sökme. Kalanlar: I1-I4 ve I10; J1-J20; G1-G6; E1-E24; C1-C4 ve C6-C9.",
+    "10'luk dişi header keserken kesim yerindeki 1 pin kaybolur. Gereken: J için 2 tam header, E için 2 tam + 4'lük parça, G1-G6 için 6'lık parça, I1-I4 + I10 için 4'lük ve 1'lik parça, C için iki 4'lük parça. Toplam 8 header yeter.",
+    "B, D, F, H satırları boş (F18 hariç): hatlar arasında yalıtım payı. Bitince multimetreyle: 5V-GND, SDA-SCL ve J satırında yan yana delikler arasında bip olmamalı."
+   ],
+   "delikler": [
+    [
+     "C1",
+     "SDA: I2"
+    ],
+    [
+     "C2",
+     "SDA: P1c"
+    ],
+    [
+     "C3",
+     "SDA: P2c"
+    ],
+    [
+     "C4",
+     "SDA: L3"
+    ],
+    [
+     "C6",
+     "SCL: I1"
+    ],
+    [
+     "C7",
+     "SCL: P1d"
+    ],
+    [
+     "C8",
+     "SCL: P2d"
+    ],
+    [
+     "C9",
+     "SCL: L4"
+    ],
+    [
+     "E1",
+     "GND: G2 (CN10 GND)"
+    ],
+    [
+     "E2",
+     "GND: G3 (CN11 GND)"
+    ],
+    [
+     "E3",
+     "GND: P1b (PCF1 GND)"
+    ],
+    [
+     "E4",
+     "GND: P2b (PCF2 GND)"
+    ],
+    [
+     "E5",
+     "GND: L2 (LCD GND)"
+    ],
+    [
+     "E6",
+     "GND: Z2 (BUZ GND)"
+    ],
+    [
+     "E7",
+     "GND: K8 (KAB GND)"
+    ],
+    [
+     "E8",
+     "GND: SG1 (SIM K-GND (anahtarın diğer ucu + LED−))"
+    ],
+    [
+     "E9",
+     "GND: SG2 (SIM Y-GND (anahtarın diğer ucu + LED−))"
+    ],
+    [
+     "E10",
+     "GND: SG3 (SIM M-GND (anahtarın diğer ucu + LED−))"
+    ],
+    [
+     "E11",
+     "GND: SG4 (SIM S-GND (anahtarın diğer ucu + LED−))"
+    ],
+    [
+     "E12",
+     "yedek GND (boş)"
+    ],
+    [
+     "E13",
+     "yedek GND (boş)"
+    ],
+    [
+     "E14",
+     "yedek GND (boş)"
+    ],
+    [
+     "E15",
+     "yedek GND (boş)"
+    ],
+    [
+     "E16",
+     "GND: BG1 (BTN COM)"
+    ],
+    [
+     "E17",
+     "GND: BG2 (BTN LED−)"
+    ],
+    [
+     "E18",
+     "GND: BG3 (BTN Şerit R−)"
+    ],
+    [
+     "E19",
+     "GND: BG4 (BTN Şerit G−)"
+    ],
+    [
+     "E20",
+     "GND: BG5 (BTN Şerit B−)"
+    ],
+    [
+     "E21",
+     "GND: TG1 (POT Pot1 GND ucu)"
+    ],
+    [
+     "E22",
+     "GND: TG2 (POT Pot2 GND ucu)"
+    ],
+    [
+     "E23",
+     "GND: TG3 (POT Pot3 GND ucu)"
+    ],
+    [
+     "E24",
+     "GND: TG4 (POT Onay GND ucu)"
+    ],
+    [
+     "G1",
+     "+5V: G1 (CN10 VCC)"
+    ],
+    [
+     "G2",
+     "+5V: P1a (PCF1 VCC)"
+    ],
+    [
+     "G3",
+     "+5V: P2a (PCF2 VCC)"
+    ],
+    [
+     "G4",
+     "+5V: L1 (LCD VCC)"
+    ],
+    [
+     "G5",
+     "+5V: Z1 (BUZ VCC)"
+    ],
+    [
+     "G6",
+     "+5V: K7 (KAB 5V)"
+    ],
+    [
+     "G7",
+     "+5V: SV1 (SIM Kırmızı LED anot (470 Ω))"
+    ],
+    [
+     "G8",
+     "+5V: SV2 (SIM Yeşil LED anot (470 Ω))"
+    ],
+    [
+     "G9",
+     "+5V: BV1 (BTN Kırmızı LED anot (470 Ω))"
+    ],
+    [
+     "G10",
+     "+5V: BV2 (BTN Yeşil LED anot (470 Ω))"
+    ],
+    [
+     "G11",
+     "+5V: TV1 (POT Pot1 5V ucu)"
+    ],
+    [
+     "G12",
+     "+5V: TV2 (POT Pot2 5V ucu)"
+    ],
+    [
+     "G13",
+     "+5V: TV3 (POT Pot3 5V ucu)"
+    ],
+    [
+     "G14",
+     "+5V: TV4 (POT Onay pull-up (10 kΩ))"
+    ],
+    [
+     "G15",
+     "+5V: TV5 (POT Kırmızı LED anot (470 Ω))"
+    ],
+    [
+     "G16",
+     "+5V: TV6 (POT Yeşil LED anot (470 Ω))"
+    ],
+    [
+     "I1",
+     "RA0: T1 kablosunun erkek ucu (kahverengi); J1 ile alttan köprü"
+    ],
+    [
+     "I2",
+     "RA1: T2 kablosunun erkek ucu (kahverengi); J2 ile alttan köprü"
+    ],
+    [
+     "I3",
+     "RA3: T3 kablosunun erkek ucu (kahverengi); J3 ile alttan köprü"
+    ],
+    [
+     "I4",
+     "RB0: N1 kablosunun erkek ucu (beyaz); J4 ile alttan köprü"
+    ],
+    [
+     "I5",
+     "RB1: S1 kablosunun erkek ucu (mor); J5 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I6",
+     "RB2: S2 kablosunun erkek ucu (mor); J6 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I7",
+     "RB3: S3 kablosunun erkek ucu (mor); J7 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I8",
+     "RB4: S4 kablosunun erkek ucu (mor); J8 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I9",
+     "RB5: B1 kablosunun erkek ucu (mor); J9 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I10",
+     "RC2: Z3 kablosunun erkek ucu (turuncu); J10 ile alttan köprü"
+    ],
+    [
+     "I11",
+     "RD0: S5 kablosunun erkek ucu (turuncu); J11 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I12",
+     "RD1: S6 kablosunun erkek ucu (turuncu); J12 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I13",
+     "RD2: S7 kablosunun erkek ucu (turuncu); J13 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I14",
+     "RD3: S8 kablosunun erkek ucu (turuncu); J14 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I15",
+     "RD4: B2 kablosunun erkek ucu (turuncu); J15 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I16",
+     "RD5: B3 kablosunun erkek ucu (turuncu); J16 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I17",
+     "RD6: B4 kablosunun erkek ucu (turuncu); J17 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I18",
+     "RD7: B5 kablosunun erkek ucu (turuncu); J18 ile alttan köprü  [zaten lehimli]"
+    ],
+    [
+     "I19",
+     "boş (header'ın artan ucu; hiçbir yere bağlanmaz)"
+    ],
+    [
+     "I20",
+     "boş (header'ın artan ucu; hiçbir yere bağlanmaz)"
+    ],
+    [
+     "J1",
+     "RA0: EasyPIC'ten gelen XA0 jumperının erkek ucu"
+    ],
+    [
+     "J2",
+     "RA1: EasyPIC'ten gelen XA1 jumperının erkek ucu"
+    ],
+    [
+     "J3",
+     "RA3: EasyPIC'ten gelen XA3 jumperının erkek ucu"
+    ],
+    [
+     "J4",
+     "RB0: EasyPIC'ten gelen XB0 jumperının erkek ucu"
+    ],
+    [
+     "J5",
+     "RB1: EasyPIC'ten gelen XB1 jumperının erkek ucu"
+    ],
+    [
+     "J6",
+     "RB2: EasyPIC'ten gelen XB2 jumperının erkek ucu"
+    ],
+    [
+     "J7",
+     "RB3: EasyPIC'ten gelen XB3 jumperının erkek ucu"
+    ],
+    [
+     "J8",
+     "RB4: EasyPIC'ten gelen XB4 jumperının erkek ucu"
+    ],
+    [
+     "J9",
+     "RB5: EasyPIC'ten gelen XB5 jumperının erkek ucu"
+    ],
+    [
+     "J10",
+     "RC2: EasyPIC'ten gelen XC2 jumperının erkek ucu"
+    ],
+    [
+     "J11",
+     "RD0: EasyPIC'ten gelen XD0 jumperının erkek ucu"
+    ],
+    [
+     "J12",
+     "RD1: EasyPIC'ten gelen XD1 jumperının erkek ucu"
+    ],
+    [
+     "J13",
+     "RD2: EasyPIC'ten gelen XD2 jumperının erkek ucu"
+    ],
+    [
+     "J14",
+     "RD3: EasyPIC'ten gelen XD3 jumperının erkek ucu"
+    ],
+    [
+     "J15",
+     "RD4: EasyPIC'ten gelen XD4 jumperının erkek ucu"
+    ],
+    [
+     "J16",
+     "RD5: EasyPIC'ten gelen XD5 jumperının erkek ucu"
+    ],
+    [
+     "J17",
+     "RD6: EasyPIC'ten gelen XD6 jumperının erkek ucu"
+    ],
+    [
+     "J18",
+     "RD7: EasyPIC'ten gelen XD7 jumperının erkek ucu"
+    ],
+    [
+     "J19",
+     "boş (header'ın artan ucu; hiçbir yere bağlanmaz)"
+    ],
+    [
+     "J20",
+     "boş (header'ın artan ucu; hiçbir yere bağlanmaz)"
+    ]
+   ]
+  },
+  "KAB": {
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 804 332\" class=\"kart\" font-family=\"Arial\"><rect x=\"33.0\" y=\"71.0\" width=\"728\" height=\"156\" rx=\"6\" fill=\"#1f6f3f\"/><text x=\"33.0\" y=\"18\" font-size=\"14\" font-weight=\"bold\">Kablo modülü: 2 x 8 cm, harflerin okunduğu yüz (A altta, 1 solda; kartla aynı yön)</text><text x=\"19.0\" y=\"218\" font-size=\"11\" text-anchor=\"middle\">A</text><text x=\"19.0\" y=\"192\" font-size=\"11\" text-anchor=\"middle\">B</text><text x=\"19.0\" y=\"166\" font-size=\"11\" text-anchor=\"middle\">C</text><text x=\"19.0\" y=\"140\" font-size=\"11\" text-anchor=\"middle\">D</text><text x=\"19.0\" y=\"114\" font-size=\"11\" text-anchor=\"middle\">E</text><text x=\"19.0\" y=\"88\" font-size=\"11\" text-anchor=\"middle\">F</text><text x=\"46\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">1</text><circle cx=\"46\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"46\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"72\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">2</text><circle cx=\"72\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"72\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"98\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">3</text><circle cx=\"98\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"98\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"124\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">4</text><circle cx=\"124\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"124\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"150\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">5</text><circle cx=\"150\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"176\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">6</text><circle cx=\"176\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"176\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"202\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">7</text><circle cx=\"202\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"202\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"228\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">8</text><circle cx=\"228\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"228\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"254\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">9</text><circle cx=\"254\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"254\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"280\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">10</text><circle cx=\"280\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"280\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"306\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">11</text><circle cx=\"306\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"306\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"332\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">12</text><circle cx=\"332\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"332\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"358\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">13</text><circle cx=\"358\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"358\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"384\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">14</text><circle cx=\"384\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"384\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"410\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">15</text><circle cx=\"410\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"410\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"436\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">16</text><circle cx=\"436\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"436\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"462\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">17</text><circle cx=\"462\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"462\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"488\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">18</text><circle cx=\"488\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"488\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"514\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">19</text><circle cx=\"514\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"514\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"540\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">20</text><circle cx=\"540\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"540\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"566\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">21</text><circle cx=\"566\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"566\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"592\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">22</text><circle cx=\"592\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"592\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"618\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">23</text><circle cx=\"618\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"618\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"644\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">24</text><circle cx=\"644\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"644\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"670\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">25</text><circle cx=\"670\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"670\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"670\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"670\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"670\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"670\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"696\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">26</text><circle cx=\"696\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"696\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"722\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">27</text><circle cx=\"722\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"722\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"722\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"722\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"722\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"722\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><text x=\"748\" y=\"241.0\" font-size=\"10\" text-anchor=\"middle\">28</text><circle cx=\"748\" cy=\"84\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"748\" cy=\"110\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"748\" cy=\"136\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"748\" cy=\"162\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"748\" cy=\"188\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><circle cx=\"748\" cy=\"214\" r=\"3.2\" fill=\"#c9a24a\" opacity=\"0.55\"/><line x1=\"46\" y1=\"214\" x2=\"98\" y2=\"214\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"188\" x2=\"98\" y2=\"188\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"162\" x2=\"98\" y2=\"162\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"136\" x2=\"98\" y2=\"136\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"110\" x2=\"98\" y2=\"110\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"46\" y1=\"84\" x2=\"98\" y2=\"84\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"202\" y1=\"214\" x2=\"202\" y2=\"84\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"202\" y1=\"84\" x2=\"254\" y2=\"84\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"202\" y1=\"214\" x2=\"254\" y2=\"214\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"748\" y1=\"214\" x2=\"748\" y2=\"84\" stroke=\"#d8d8d8\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-dasharray=\"\"/><line x1=\"696\" y1=\"84\" x2=\"748\" y2=\"84\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"3 2\"/><line x1=\"98\" y1=\"214\" x2=\"202\" y2=\"214\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"210.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"232.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><line x1=\"98\" y1=\"188\" x2=\"202\" y2=\"188\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"184.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"206.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><line x1=\"98\" y1=\"162\" x2=\"202\" y2=\"162\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"158.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"180.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><line x1=\"98\" y1=\"136\" x2=\"202\" y2=\"136\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"132.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"154.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><line x1=\"98\" y1=\"110\" x2=\"202\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"106.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"128.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><line x1=\"98\" y1=\"84\" x2=\"202\" y2=\"84\" stroke=\"#bbb\" stroke-width=\"2\"/><rect x=\"139.0\" y=\"80.0\" width=\"22\" height=\"8\" rx=\"3\" fill=\"#e8d3a0\" stroke=\"#7a5\"/><text x=\"150.0\" y=\"102.0\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\" dx=\"0\"></text><circle cx=\"46\" cy=\"214\" r=\"6.5\" fill=\"#d22\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"214\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"214\" r=\"6.5\" fill=\"#d22\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"188\" r=\"6.5\" fill=\"#1f5fd6\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"188\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"188\" r=\"6.5\" fill=\"#1f5fd6\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"162\" r=\"6.5\" fill=\"#e6b800\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"162\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"162\" r=\"6.5\" fill=\"#e6b800\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"136\" r=\"6.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"136\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"136\" r=\"6.5\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"110\" r=\"6.5\" fill=\"#1f5fd6\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"110\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"110\" r=\"6.5\" fill=\"#1f5fd6\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"46\" cy=\"84\" r=\"6.5\" fill=\"#222\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"84\" r=\"6\" fill=\"#888\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"748\" cy=\"84\" r=\"6.5\" fill=\"#222\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"46\" y=\"62\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">dişi</text><text x=\"150\" y=\"62\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">10 kΩ x 6</text><text x=\"202\" y=\"62\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">5V</text><text x=\"748\" y=\"62\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">erkek</text><text x=\"72\" y=\"36\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">K1-K6</text><text x=\"748\" y=\"36\" font-size=\"11\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">GND</text><circle cx=\"254\" cy=\"84\" r=\"6\" fill=\"#d22\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"264\" y=\"87\" font-size=\"9\" fill=\"#fff\">K7 (5V)</text><circle cx=\"254\" cy=\"214\" r=\"6\" fill=\"#d22\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"264\" y=\"217\" font-size=\"9\" fill=\"#fff\">LED&#x27;lere 5V</text><circle cx=\"696\" cy=\"84\" r=\"6\" fill=\"#222\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"696\" y=\"102\" font-size=\"7.5\" fill=\"#fff\" text-anchor=\"middle\">K8 (GND)</text><g font-size=\"10\" transform=\"translate(33.0,270)\"><rect x=\"0\" y=\"0\" width=\"12\" height=\"12\" fill=\"#111\" stroke=\"#ddd\"/><text x=\"16\" y=\"10\">dişi header (kablonun erkek ucu takılır)</text><circle cx=\"200\" cy=\"6\" r=\"6\" fill=\"#f07d00\" stroke=\"#fff\"/><text x=\"210\" y=\"10\">kablo lehim deliği (renk = kablo)</text><line x1=\"380\" y1=\"6\" x2=\"402\" y2=\"6\" stroke=\"#d8d8d8\" stroke-width=\"5\" stroke-dasharray=\"3 2\"/><text x=\"406\" y=\"10\">alttan lehim köprüsü</text><line x1=\"520\" y1=\"6\" x2=\"542\" y2=\"6\" stroke=\"#d8d8d8\" stroke-width=\"7\"/><text x=\"546\" y=\"10\">alttan çıplak tel</text><circle cx=\"6\" cy=\"26\" r=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"16\" y=\"30\">oyun kablosunun kesik ucu</text><rect x=\"200\" y=\"20\" width=\"12\" height=\"12\" fill=\"#111\" stroke=\"#3cff6e\" stroke-width=\"2.5\"/><text x=\"216\" y=\"30\">zaten lehimlediğin header</text></g></svg>",
+   "notlar": [
+    "Harita, kartın harf ve numaraların okunduğu yüzü; kablolar bu yüzden girer, alttan lehimlenir. Kenarlardaki oval pedler kullanılmıyor.",
+    "Satır A-F = kablo 1-6. Sütun 1: dişi yarının kesik ucu, sütun 28: erkek yarının kesik ucu (aynı satırda).",
+    "Her satırda: sütun 1-2-3 alttan köprü; K1-K6 kablosu sütun 2'ye; 10 kΩ direnç sütun 3 ile sütun 7 arasına (bacaklar 4 delik arayla bükülür).",
+    "Sütun 7: A7'den F7'ye alttan çıplak tel = 5V hattı (6 direncin bacakları burada). K7 (5V) F9'a, F7-F8-F9 köprü. A7-A8-A9 köprü; A9'dan çıkan tel iki durum LED'inin dirençlerine gider (LED'e 470 Ω, katotlar KL1/KL2'ye).",
+    "Sütun 28: A28'den F28'e alttan çıplak tel = GND hattı. K8 (GND) F26'ya, F26-F27-F28 köprü.",
+    "Bitince multimetreyle: kablolar takılıyken her K deliği (sütun 2) GND'ye bip; kablo çıkarılınca bip yok. 5V hattı ile GND arasında bip olmamalı."
+   ],
+   "delikler": [
+    [
+     "A1",
+     "kablo 1 (kırmızı) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "A2",
+     "K1 kablosu (PCF #1 P0'e gider); 1-2-3 köprü"
+    ],
+    [
+     "A9",
+     "iki durum LED'inin 470 Ω dirençlerine giden 5V teli; A7-A8-A9 köprü"
+    ],
+    [
+     "A28",
+     "kablo 1 (kırmızı) ERKEK yarısının kesik ucu"
+    ],
+    [
+     "B1",
+     "kablo 2 (mavi) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "B2",
+     "K2 kablosu (PCF #1 P1'e gider); 1-2-3 köprü"
+    ],
+    [
+     "B28",
+     "kablo 2 (mavi) ERKEK yarısının kesik ucu"
+    ],
+    [
+     "C1",
+     "kablo 3 (sarı) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "C2",
+     "K3 kablosu (PCF #1 P2'e gider); 1-2-3 köprü"
+    ],
+    [
+     "C28",
+     "kablo 3 (sarı) ERKEK yarısının kesik ucu"
+    ],
+    [
+     "D1",
+     "kablo 4 (beyaz) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "D2",
+     "K4 kablosu (PCF #1 P3'e gider); 1-2-3 köprü"
+    ],
+    [
+     "D28",
+     "kablo 4 (beyaz) ERKEK yarısının kesik ucu"
+    ],
+    [
+     "E1",
+     "kablo 5 (mavi) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "E2",
+     "K5 kablosu (PCF #1 P4'e gider); 1-2-3 köprü"
+    ],
+    [
+     "E28",
+     "kablo 5 (mavi) ERKEK yarısının kesik ucu"
+    ],
+    [
+     "F1",
+     "kablo 6 (siyah) DİŞİ yarısının kesik ucu"
+    ],
+    [
+     "F2",
+     "K6 kablosu (PCF #1 P5'e gider); 1-2-3 köprü"
+    ],
+    [
+     "F9",
+     "K7 kablosu (5V, PAK'tan); F7-F8-F9 köprü"
+    ],
+    [
+     "F26",
+     "K8 kablosu (GND, PAK'tan); F26-F27-F28 köprü"
+    ],
+    [
+     "F28",
+     "kablo 6 (siyah) ERKEK yarısının kesik ucu"
+    ]
+   ]
+  }
+ }
+}

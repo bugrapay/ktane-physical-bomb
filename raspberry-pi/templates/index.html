@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KTANE Rehber</title>
+<style>
+  :root {
+    --bg: #14161a; --panel: #1d2026; --line: #2d313a; --text: #e8e6e1; --muted: #9a9890;
+    --accent: #f2b134; --ok: #3fb67a; --bad: #e5534b; --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+  /* Dil: body.en ise Türkçe gizli, değilse İngilizce gizli */
+  body.en [data-lang="tr"], body:not(.en) [data-lang="en"] { display: none !important; }
+  header { position: sticky; top: 0; z-index: 5; background: #0f1114; border-bottom: 1px solid var(--line); padding: 10px 16px 8px; }
+  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .brand { font-weight: 700; letter-spacing: .08em; font-size: 13px; color: var(--muted); }
+  .lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .lang button { background: transparent; color: var(--muted); padding: 3px 10px; font-size: 12px; border-radius: 0; }
+  .lang button.on { background: var(--accent); color: #1a1406; }
+  .timer { font: 700 40px/1 var(--mono); color: var(--accent); letter-spacing: .04em; }
+  .timer.urgent { color: var(--bad); }
+  .strikes { display: flex; gap: 6px; }
+  .strikes span { width: 26px; height: 26px; border: 2px solid var(--line); border-radius: 6px; display: grid; place-items: center; font: 700 16px var(--mono); color: var(--bad); }
+  .strikes span.x { border-color: var(--bad); background: rgba(229,83,75,.15); }
+  .mods { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .mod { font-size: 13px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+  .mod.ok { border-color: var(--ok); color: var(--ok); background: rgba(63,182,122,.1); }
+  .banner { margin: 12px 16px 0; padding: 10px 14px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); }
+  .banner.win { border-color: var(--ok); color: var(--ok); font-weight: 700; }
+  .banner.boom { border-color: var(--bad); color: var(--bad); font-weight: 700; }
+  .banner.warn { border-color: var(--accent); color: var(--accent); }
+  nav { display: flex; gap: 6px; overflow-x: auto; padding: 12px 16px 4px; position: sticky; top: 108px; background: var(--bg); z-index: 4; }
+  nav a { flex: none; color: var(--text); text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 8px; background: var(--panel); border: 1px solid var(--line); }
+  main { max-width: 760px; margin: 0 auto; padding: 4px 16px 40px; }
+  section { scroll-margin-top: 170px; border-bottom: 1px solid var(--line); padding: 8px 0 20px; }
+  h2 { font-size: 22px; margin: 18px 0 6px; color: var(--accent); }
+  h3 { font-size: 17px; margin: 16px 0 6px; }
+  .quip { color: var(--muted); font-style: italic; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-weight: 600; }
+  code, .lcd { font-family: var(--mono); }
+  /* Bizim LCD: mavi arka plan, beyaz yazı */
+  .lcd { display: block; white-space: pre; background: #1f45c8; color: #f4f7ff; padding: 10px 12px; border-radius: 6px;
+         font-size: 15px; line-height: 1.35; overflow-x: auto; border: 3px solid #13235e; text-shadow: 0 0 2px rgba(255,255,255,.35); }
+  ol li, ul li { margin: 4px 0; }
+  .log { font: 13px/1.6 var(--mono); color: var(--muted); }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 0; padding: 14px 18px; font-weight: 700; }
+  .abort { background: transparent; border: 1px solid var(--bad); color: var(--bad); padding: 8px 14px; font-size: 14px; }
+  #pot { position: fixed; inset: 0; background: rgba(0,0,0,.75); display: none; align-items: center; justify-content: center; z-index: 10; padding: 16px; }
+  #pot.on { display: flex; }
+  .card { background: var(--panel); border: 2px solid var(--accent); border-radius: 14px; padding: 20px; width: 100%; max-width: 420px; }
+  .vals { display: flex; gap: 10px; justify-content: center; margin: 14px 0; }
+  .vals div { text-align: center; }
+  .vals b { display: block; font: 700 44px/1.1 var(--mono); width: 80px; padding: 8px 0; border: 1px solid var(--line); border-radius: 10px; }
+  .vals small { color: var(--muted); }
+  .btns { display: flex; gap: 10px; margin-top: 14px; }
+  .btns button { flex: 1; font-size: 18px; }
+  .yes { background: var(--ok); color: #08140d; }
+  .no { background: var(--bad); color: #1a0706; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="row" style="justify-content: space-between">
+    <span class="brand"><span data-lang="tr">KTANE · REHBER</span><span data-lang="en">KTANE · EXPERT</span></span>
+    <span class="row" style="gap:10px">
+      <span class="brand" id="state">…</span>
+      <span class="lang"><button id="btn-tr">TR</button><button id="btn-en">EN</button></span>
+    </span>
+  </div>
+  <div class="row" style="margin-top: 4px">
+    <span class="timer" id="timer">--:--</span>
+    <span class="strikes" id="strikes"></span>
+  </div>
+  <div class="mods" id="mods"></div>
+</header>
+
+<div class="banner" id="banner">…</div>
+
+<nav data-lang="tr">
+  <a href="#genel">Genel</a><a href="#ekran">Ekran</a><a href="#kablolar">Kablolar</a>
+  <a href="#dugme">Düğme</a><a href="#simon">Simon</a><a href="#pot-kural">Pot</a><a href="#ekler">Ekler</a>
+</nav>
+<nav data-lang="en">
+  <a href="#en-genel">General</a><a href="#en-ekran">Display</a><a href="#en-kablolar">Wires</a>
+  <a href="#en-dugme">Button</a><a href="#en-simon">Simon</a><a href="#en-pot">Pots</a><a href="#en-ekler">Appendix</a>
+</nav>
+
+<main>
+<!-- ============================== TÜRKÇE ============================== -->
+<div data-lang="tr">
+<section id="genel">
+  <h2>Bomba İmha Etmek</h2>
+  <p>Bombayı göremezsin; İmhacı gördüğü her şeyi sana anlatacak, sen de bu kurallara göre ne yapacağını söyleyeceksin.</p>
+  <p>Bomba, sayaç 0:00'a geldiğinde ya da hata hakkı bittiğinde patlar. Kurtarmanın tek yolu, süre dolmadan dört modülün hepsini etkisiz hâle getirmektir: <b>Kablolar</b>, <b>Devasa Düğme</b>, <b>Simon Diyor Ki</b>, <b>Üçlü Potansiyometre</b>. Modüller istenen sırayla çözülebilir.</p>
+  <p>Her modülün köşesinde iki LED vardır: <b>yeşil</b> yanıyorsa modül çözülmüştür; <b>kırmızı</b> yanıp sönüyorsa orada az önce hata yapılmıştır.</p>
+  <h3>Hatalar</h3>
+  <p>Her hatada buzzer uyarı verir ve sayaç daha hızlı akar. Hata hakkı oyun başındaki zorluğa bağlıdır:</p>
+  <table>
+    <tr><th>Zorluk</th><th>Bomba patlar</th></tr>
+    <tr><td>Kolay</td><td>5. hatada</td></tr>
+    <tr><td>Normal</td><td>3. hatada</td></tr>
+    <tr><td>Zor</td><td>İlk hatada (ekranda hata göstergesi yoktur)</td></tr>
+  </table>
+  <p>Bazı kurallar hata sayısına göre değişir (Simon, Üçlü Pot). Her hatadan sonra hata sayısını yeniden kontrol et; üstteki kutular da gösterir.</p>
+</section>
+
+<section id="ekran">
+  <h2>Bilgi Toplamak</h2>
+  <p>Bombaya özel bilgiler bombanın 4 satırlık ekranında yazar. İmhacıdan ekranı okumasını iste.</p>
+  <code class="lcd">SURE 04:59 HATA:X_
+SN:AL5QF2   PIL:3
+IND:*CAR FRK *BOB
+DUGME: PATLAT</code>
+  <table>
+    <tr><th>Satır</th><th>Anlamı</th></tr>
+    <tr><td><code>SURE</code></td><td>Kalan süre (dakika:saniye). Devasa Düğme'deki "sayaç" budur.</td></tr>
+    <tr><td><code>HATA</code></td><td>Her <code>X</code> bir hata, her <code>_</code> bir hata hakkı.</td></tr>
+    <tr><td><code>SN</code></td><td>Seri numarası; 6 karakter, son karakter rakam. Sesli harfler: A, E, I, O, U.</td></tr>
+    <tr><td><code>PIL</code></td><td>Pil sayısı (0–4).</td></tr>
+    <tr><td><code>IND</code></td><td>İndikatörler; başında <code>*</code> olan <b>yanıyor</b>, olmayan <b>sönük</b>.</td></tr>
+    <tr><td><code>DUGME</code></td><td>Devasa Düğme'nin yazısı.</td></tr>
+  </table>
+  <p>Ekran Türkçe harf gösteremez: <code>IPTAL ET</code> = İptal Et, <code>PATLAT</code> = Patlat, <code>BASILI TUT</code> = Basılı Tut, <code>BAS</code> = Bas.</p>
+</section>
+
+<section id="kablolar">
+  <h2>Modül: Kablolar</h2>
+  <p class="quip">Kablolar elektroniğin damarlarıdır. Ya da arterleri. Hangisiydi? Neyse, birini çekeceksin.</p>
+  <p>Her zaman <b>6 kablo</b> vardır; sıra yukarıdan aşağıya. Kablonun çekilmesi, kesilmesi demektir. İmhacıdan renkleri yukarıdan aşağı saymasını iste ve <b>ilk uyan</b> kurala göre hareket et:</p>
+  <ol>
+    <li>Yanan bir CAR indikatörü varsa ve 2'den fazla pil varsa, kırmızı kabloyu çek.</li>
+    <li>Aksi takdirde, seri numarasının son rakamı 0 ise, son kabloyu çek.</li>
+    <li>Aksi takdirde, seri numarasında hiç sesli harf yoksa ve hiç pil yoksa, sarı kabloyu çek.</li>
+    <li>Aksi takdirde, yanan bir FRK ya da yanan bir BOB indikatörü varsa, ilk mavi kabloyu çek.</li>
+    <li>Aksi takdirde, seri numarasının son rakamı tek ise, son mavi kabloyu çek.</li>
+    <li>Aksi takdirde, beyaz kabloyu çek.</li>
+  </ol>
+  <p>Yanlış kablo bir hatadır. Çekilen kablo kesilmiş sayılır, geri takmak bir şey değiştirmez; doğru kablo yine aynıdır. "Son kablo", "ilk mavi" gibi ifadeler çekilmiş kablolar dahil 6 kabloya göre sayılır.</p>
+</section>
+
+<section id="dugme">
+  <h2>Modül: Devasa Düğme</h2>
+  <p class="quip">Sana direkt bas diyen basit bir düğme olduğunu düşünebilirsin. İşte böyle basit düşünceler kaybetmene sebep oluyor.</p>
+  <p>Düğmenin yanında üç ışıklı (kırmızı, yeşil, mavi) bir <b>şerit</b> vardır. <b>Düğmenin rengi</b>, düğmeye basılmamışken şeritte yanan renktir (birden fazla ışık yanıyorsa Ek C). <b>Düğmenin yazısı</b> ekrandaki <code>DUGME</code> satırıdır. <b>İlk uyan</b> kurala göre hareket et:</p>
+  <ol>
+    <li>Düğme mavi ise ve "İptal Et" diyorsa, basılı tut.</li>
+    <li>1'den fazla pil varsa ve düğme "Patlat" diyorsa, bas ve hemen bırak.</li>
+    <li>Düğme beyaz ise ve yanan bir CAR indikatörü varsa, basılı tut.</li>
+    <li>2'den fazla pil varsa ve yanan bir FRK indikatörü varsa, bas ve hemen bırak.</li>
+    <li>Düğme sarı ise, basılı tut.</li>
+    <li>Düğme kırmızı ise ve "Basılı Tut" diyorsa, bas ve hemen bırak.</li>
+    <li>Hiçbiri uymuyorsa, basılı tut.</li>
+  </ol>
+  <p>"Bas ve hemen bırak" yarım saniyeden kısa bir basıştır. Yanlış türde basış hatadır.</p>
+  <h3>Basılı tutulan düğmeyi bırakma</h3>
+  <p>Basılı tutulunca şerit renk değiştirir. Yeni rengine göre bırak:</p>
+  <table>
+    <tr><th>Şerit</th><th>Bırakma anı</th></tr>
+    <tr><td>Mavi</td><td>Sayaçta herhangi bir yerde <b>4</b> varken</td></tr>
+    <tr><td>Beyaz</td><td>Sayaçta herhangi bir yerde <b>1</b> varken</td></tr>
+    <tr><td>Sarı</td><td>Sayaçta herhangi bir yerde <b>5</b> varken</td></tr>
+    <tr><td>Kırmızı</td><td>Sayaçta herhangi bir yerde <b>2</b> varken</td></tr>
+    <tr><td>Yeşil</td><td>Sayaçta herhangi bir yerde <b>3</b> varken</td></tr>
+    <tr><td>Camgöbeği</td><td>Sayaçta herhangi bir yerde <b>0</b> varken</td></tr>
+    <tr><td>Mor</td><td>Saniyenin iki hanesi aynıyken (ör. 2:<b>33</b>)</td></tr>
+  </table>
+  <p>Yanlış anda bırakmak hatadır; düğmeye yeniden basılabilir.</p>
+</section>
+
+<section id="simon">
+  <h2>Modül: Simon Diyor Ki</h2>
+  <p class="quip">Çocukken oynadığın oyuncağa benziyor. Ama bu, bir milyoncudan alınmış çakması.</p>
+  <p>Dört düğme baklava dizilidir: mavi üstte, kırmızı solda, sarı sağda, yeşil altta. Bir ışık yanıp söner; tabloya göre karşılık gelen düğmeye basılır. Her doğru diziden sonra dizi bir ışık uzar; 3–5 ışıklık dizi bitince modül çözülür. Yanlış basış hatadır ve dizi baştan gösterilir. <b>Her hatadan sonra yeni satıra geç.</b></p>
+  <h3>Seri numarası sesli harf içeriyorsa</h3>
+  <table>
+    <tr><th>Hata</th><th>Kırmızı ışık</th><th>Mavi ışık</th><th>Yeşil ışık</th><th>Sarı ışık</th></tr>
+    <tr><td>0</td><td>Mavi</td><td>Kırmızı</td><td>Sarı</td><td>Yeşil</td></tr>
+    <tr><td>1</td><td>Sarı</td><td>Yeşil</td><td>Mavi</td><td>Kırmızı</td></tr>
+    <tr><td>2+</td><td>Yeşil</td><td>Kırmızı</td><td>Sarı</td><td>Mavi</td></tr>
+  </table>
+  <h3>Seri numarası sesli harf içermiyorsa</h3>
+  <table>
+    <tr><th>Hata</th><th>Kırmızı ışık</th><th>Mavi ışık</th><th>Yeşil ışık</th><th>Sarı ışık</th></tr>
+    <tr><td>0</td><td>Mavi</td><td>Sarı</td><td>Yeşil</td><td>Kırmızı</td></tr>
+    <tr><td>1</td><td>Kırmızı</td><td>Mavi</td><td>Sarı</td><td>Yeşil</td></tr>
+    <tr><td>2+</td><td>Sarı</td><td>Yeşil</td><td>Mavi</td><td>Kırmızı</td></tr>
+  </table>
+  <p>Sütun = yanan ışık, hücre = basılacak düğme.</p>
+</section>
+
+<section id="pot-kural">
+  <h2>Modül: Üçlü Potansiyometre</h2>
+  <p class="quip">Üç düğme, bin olasılık ve tek bir doğru cevap. Şifreli kasa gibi, ama kasanın içinde bomba var.</p>
+  <p>Soldan sağa Pot 1, Pot 2, Pot 3 ve kırmızı <b>Onay</b> düğmesi. Her potun kadranı 0–9'dur.</p>
+  <table>
+    <tr><th>Pot</th><th>Değer</th></tr>
+    <tr><td>Pot 1</td><td>Seri numarasında soldan okununca <b>ilk rakam</b></td></tr>
+    <tr><td>Pot 2</td><td><b>Pil sayısı + yanan indikatör sayısı</b> (9'dan büyükse 9)</td></tr>
+    <tr><td>Pot 3</td><td><b>Son rakam + hata sayısı</b> (10 ya da üstüyse yalnızca birler basamağı)</td></tr>
+  </table>
+  <p>İmhacı Onay'a basınca okunan değerler bu ekranda açılır. Kendi hesabınla karşılaştır:</p>
+  <table>
+    <tr><th>Okunan</th><th>Onayla</th><th>Reddet</th></tr>
+    <tr><td>Doğru</td><td>Modül çözülür</td><td>Hata</td></tr>
+    <tr><td>Yanlış</td><td>Hata</td><td>Hata yok; İmhacı yeniden ayarlar</td></tr>
+  </table>
+</section>
+
+<section id="ekler">
+  <h2>Ek A: İndikatörler</h2>
+  <p>En fazla 3 indikatör; <code>*</code> = yanıyor. Olası: SND, CLR, CAR, IND, FRQ, SIG, NSA, MSA, TRN, BOB, FRK, BGR, HLL.</p>
+  <h2>Ek B: Piller</h2>
+  <p>Yalnızca sayı önemlidir (<code>PIL</code>, 0–4).</p>
+  <h2>Ek C: Renk Karışımı</h2>
+  <p>Şeritteki ışıklar birlikte yanınca tek renk sayılır. Boya karışımını unut; ışık başka türlü karışır.</p>
+  <table>
+    <tr><th>Yanan ışıklar</th><th>Renk</th></tr>
+    <tr><td>Yalnız kırmızı</td><td>Kırmızı</td></tr>
+    <tr><td>Yalnız yeşil</td><td>Yeşil</td></tr>
+    <tr><td>Yalnız mavi</td><td>Mavi</td></tr>
+    <tr><td>Kırmızı + yeşil</td><td>Sarı</td></tr>
+    <tr><td>Kırmızı + mavi</td><td>Mor</td></tr>
+    <tr><td>Mavi + yeşil</td><td>Camgöbeği</td></tr>
+    <tr><td>Üçü birden</td><td>Beyaz</td></tr>
+  </table>
+  <p>Düğmenin rengi (basılmadan önce) yalnızca mavi, kırmızı, sarı ya da beyaz olabilir.</p>
+</section>
+</div>
+
+<!-- ============================== ENGLISH ============================== -->
+<div data-lang="en">
+<section id="en-genel">
+  <h2>Defusing the Bomb</h2>
+  <p>You can't see the bomb. The Defuser will describe everything to you, and you tell them what to do using these rules.</p>
+  <p>The bomb explodes when the timer reaches 0:00 or when it runs out of strikes. The only way to save it is to disarm all four modules before time runs out: <b>Wires</b>, <b>The Button</b>, <b>Simon Says</b> and <b>Triple Potentiometer</b>. Modules can be solved in any order.</p>
+  <p>Each module has two LEDs in its corner: <b>green</b> means the module is disarmed; <b>red</b> blinking means a mistake was just made there.</p>
+  <h3>Strikes</h3>
+  <p>Each strike sounds the buzzer and makes the timer run faster. The number of allowed strikes depends on the difficulty chosen at the start:</p>
+  <table>
+    <tr><th>Difficulty</th><th>Bomb explodes</th></tr>
+    <tr><td>Easy (KOLAY)</td><td>on the 5th strike</td></tr>
+    <tr><td>Normal</td><td>on the 3rd strike</td></tr>
+    <tr><td>Hard (ZOR)</td><td>on the first strike (no strike indicator on the display)</td></tr>
+  </table>
+  <p>Some rules depend on the number of strikes (Simon, Triple Pot). Check the strike count again after every strike; the boxes at the top show it too.</p>
+</section>
+
+<section id="en-ekran">
+  <h2>Gathering Information</h2>
+  <p>Bomb-specific information is shown on the bomb's 4-line display. Ask the Defuser to read it out.</p>
+  <code class="lcd">SURE 04:59 HATA:X_
+SN:AL5QF2   PIL:3
+IND:*CAR FRK *BOB
+DUGME: PATLAT</code>
+  <table>
+    <tr><th>Line</th><th>Meaning</th></tr>
+    <tr><td><code>SURE</code></td><td>Time left (minutes:seconds). This is "the timer" for The Button.</td></tr>
+    <tr><td><code>HATA</code></td><td>Strikes: each <code>X</code> is a strike, each <code>_</code> a strike still allowed.</td></tr>
+    <tr><td><code>SN</code></td><td>Serial number; 6 characters, the last one is always a digit. Vowels: A, E, I, O, U.</td></tr>
+    <tr><td><code>PIL</code></td><td>Number of batteries (0–4).</td></tr>
+    <tr><td><code>IND</code></td><td>Indicators; one starting with <code>*</code> is <b>lit</b>, without it <b>unlit</b>.</td></tr>
+    <tr><td><code>DUGME</code></td><td>The label on The Button.</td></tr>
+  </table>
+  <p>The display shows labels in Turkish: <code>IPTAL ET</code> = Abort, <code>PATLAT</code> = Detonate, <code>BASILI TUT</code> = Hold, <code>BAS</code> = Press.</p>
+</section>
+
+<section id="en-kablolar">
+  <h2>Module: Wires</h2>
+  <p class="quip">Wires are the lifeblood of electronics. Wait, no, electricity is the lifeblood. Wires are more like the arteries. The veins? No matter, you're pulling one out.</p>
+  <p>There are always <b>6 wires</b>, ordered top to bottom. Pulling a wire out counts as cutting it. Ask the Defuser to list the colours from top to bottom, then follow the <b>first rule that applies</b>:</p>
+  <ol>
+    <li>If there is a lit CAR indicator and more than 2 batteries, pull the red wire.</li>
+    <li>Otherwise, if the last digit of the serial number is 0, pull the last wire.</li>
+    <li>Otherwise, if the serial number has no vowels and there are no batteries, pull the yellow wire.</li>
+    <li>Otherwise, if there is a lit FRK or a lit BOB indicator, pull the first blue wire.</li>
+    <li>Otherwise, if the last digit of the serial number is odd, pull the last blue wire.</li>
+    <li>Otherwise, pull the white wire.</li>
+  </ol>
+  <p>A wrong wire is a strike. A pulled wire stays cut; plugging it back changes nothing and the correct wire stays the same. "Last wire", "first blue" and so on count all 6 wires, pulled ones included.</p>
+</section>
+
+<section id="en-dugme">
+  <h2>Module: The Button</h2>
+  <p class="quip">You might think that a button telling you to press it is pretty straightforward. That's the kind of thinking that gets people exploded.</p>
+  <p>Next to the button is a <b>strip</b> of three lights (red, green, blue). <b>The button's colour</b> is the colour shown on the strip while the button is not pressed (if several lights are on, see Appendix C). <b>The button's label</b> is the <code>DUGME</code> line on the display. Follow the <b>first rule that applies</b>:</p>
+  <ol>
+    <li>If the button is blue and says "Abort", hold the button.</li>
+    <li>If there is more than 1 battery and the button says "Detonate", press and immediately release.</li>
+    <li>If the button is white and there is a lit CAR indicator, hold the button.</li>
+    <li>If there are more than 2 batteries and there is a lit FRK indicator, press and immediately release.</li>
+    <li>If the button is yellow, hold the button.</li>
+    <li>If the button is red and says "Hold", press and immediately release.</li>
+    <li>If none of the above apply, hold the button.</li>
+  </ol>
+  <p>"Press and immediately release" means a press shorter than half a second. The wrong kind of press is a strike.</p>
+  <h3>Releasing a held button</h3>
+  <p>While the button is held, the strip changes colour. Release it according to the new colour:</p>
+  <table>
+    <tr><th>Strip</th><th>Release when</th></tr>
+    <tr><td>Blue</td><td>the timer has a <b>4</b> in any position</td></tr>
+    <tr><td>White</td><td>the timer has a <b>1</b> in any position</td></tr>
+    <tr><td>Yellow</td><td>the timer has a <b>5</b> in any position</td></tr>
+    <tr><td>Red</td><td>the timer has a <b>2</b> in any position</td></tr>
+    <tr><td>Green</td><td>the timer has a <b>3</b> in any position</td></tr>
+    <tr><td>Cyan</td><td>the timer has a <b>0</b> in any position</td></tr>
+    <tr><td>Purple</td><td>both seconds digits are the same (e.g. 2:<b>33</b>)</td></tr>
+  </table>
+  <p>Releasing at the wrong moment is a strike; the button can be pressed again.</p>
+</section>
+
+<section id="en-simon">
+  <h2>Module: Simon Says</h2>
+  <p class="quip">This is like one of those toys you played with as a kid. Except this one is a cheap knock-off from a dollar store.</p>
+  <p>The four buttons form a diamond: blue at the top, red on the left, yellow on the right, green at the bottom. A light flashes; press the matching button from the table. After each correct sequence one more light is added; when the 3–5 light sequence is complete, the module is disarmed. A wrong press is a strike and the sequence starts over. <b>After every strike, use the next row.</b></p>
+  <h3>If the serial number contains a vowel</h3>
+  <table>
+    <tr><th>Strikes</th><th>Red flash</th><th>Blue flash</th><th>Green flash</th><th>Yellow flash</th></tr>
+    <tr><td>0</td><td>Blue</td><td>Red</td><td>Yellow</td><td>Green</td></tr>
+    <tr><td>1</td><td>Yellow</td><td>Green</td><td>Blue</td><td>Red</td></tr>
+    <tr><td>2+</td><td>Green</td><td>Red</td><td>Yellow</td><td>Blue</td></tr>
+  </table>
+  <h3>If the serial number does not contain a vowel</h3>
+  <table>
+    <tr><th>Strikes</th><th>Red flash</th><th>Blue flash</th><th>Green flash</th><th>Yellow flash</th></tr>
+    <tr><td>0</td><td>Blue</td><td>Yellow</td><td>Green</td><td>Red</td></tr>
+    <tr><td>1</td><td>Red</td><td>Blue</td><td>Yellow</td><td>Green</td></tr>
+    <tr><td>2+</td><td>Yellow</td><td>Green</td><td>Blue</td><td>Red</td></tr>
+  </table>
+  <p>Column = the light that flashed, cell = the button to press.</p>
+</section>
+
+<section id="en-pot">
+  <h2>Module: Triple Potentiometer</h2>
+  <p class="quip">Three knobs, a thousand combinations and one right answer. Like a safe, except the safe is a bomb.</p>
+  <p>From left to right: Pot 1, Pot 2, Pot 3 and a red <b>Confirm</b> button. Each knob has a 0–9 dial.</p>
+  <table>
+    <tr><th>Pot</th><th>Value</th></tr>
+    <tr><td>Pot 1</td><td>The <b>first digit</b> of the serial number, reading left to right</td></tr>
+    <tr><td>Pot 2</td><td><b>Batteries + lit indicators</b> (9 if more than 9)</td></tr>
+    <tr><td>Pot 3</td><td><b>Last digit + number of strikes</b> (if 10 or more, only the ones digit)</td></tr>
+  </table>
+  <p>When the Defuser presses Confirm, the values read from the knobs pop up on this screen. Compare them with your own calculation:</p>
+  <table>
+    <tr><th>Values read</th><th>Approve</th><th>Reject</th></tr>
+    <tr><td>Correct</td><td>Module disarmed</td><td>Strike</td></tr>
+    <tr><td>Wrong</td><td>Strike</td><td>No strike; the Defuser sets them again</td></tr>
+  </table>
+</section>
+
+<section id="en-ekler">
+  <h2>Appendix A: Indicators</h2>
+  <p>Up to 3 indicators; <code>*</code> = lit. Possible: SND, CLR, CAR, IND, FRQ, SIG, NSA, MSA, TRN, BOB, FRK, BGR, HLL.</p>
+  <h2>Appendix B: Batteries</h2>
+  <p>Only the number matters (<code>PIL</code>, 0–4).</p>
+  <h2>Appendix C: Colour Mixing</h2>
+  <p>Lights on the strip that are on together count as one colour. Forget mixing paint; light mixes differently.</p>
+  <table>
+    <tr><th>Lights on</th><th>Colour</th></tr>
+    <tr><td>Red only</td><td>Red</td></tr>
+    <tr><td>Green only</td><td>Green</td></tr>
+    <tr><td>Blue only</td><td>Blue</td></tr>
+    <tr><td>Red + green</td><td>Yellow</td></tr>
+    <tr><td>Red + blue</td><td>Purple</td></tr>
+    <tr><td>Blue + green</td><td>Cyan</td></tr>
+    <tr><td>All three</td><td>White</td></tr>
+  </table>
+  <p>The button's colour (before pressing) can only be blue, red, yellow or white.</p>
+</section>
+</div>
+
+<section>
+  <h3 id="t-log">Olaylar</h3>
+  <div class="log" id="log"></div>
+  <p><button class="abort" id="abort">Oyunu iptal et</button>
+     <button class="abort" id="kapat">Pi'yi kapat</button></p>
+</section>
+</main>
+
+<div id="pot">
+  <div class="card">
+    <div class="brand" id="t-pot1">POT ONAYI</div>
+    <h3 style="margin:6px 0 0" id="t-pot2">İmhacı potları onayladı</h3>
+    <div class="vals">
+      <div><b id="p1">-</b><small>Pot 1</small></div>
+      <div><b id="p2">-</b><small>Pot 2</small></div>
+      <div><b id="p3">-</b><small>Pot 3</small></div>
+    </div>
+    <p style="margin:0;color:var(--muted);font-size:14px" id="t-pot3"></p>
+    <div class="btns">
+      <button class="yes" data-onay="1" id="t-yes">Onayla</button>
+      <button class="no" data-onay="0" id="t-no">Reddet</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ---- Arayüz metinleri (kılavuzun kendisi yukarıda iki dilde) ----
+const T = {
+  tr: {
+    mods: {KAB: "Kablolar", BTN: "Devasa Düğme", SIM: "Simon", POT: "Üçlü Pot"},
+    state: {menu: "menü", hazirlik: "hazırlık", oyun: "oyunda", bitti: "bitti"},
+    lost: "Bombadan haber alınamıyor (bağlantı?)",
+    noserver: "Rehber sunucusuna ulaşılamıyor.",
+    menu: "Bomba menüde: İmhacı beyaz düğmeye basınca oyun başlar.",
+    prep: "Bomba hazırlanıyor… 3, 2, 1",
+    play: (h, c) => `Oyun sürüyor · ${h} hata · ${c}/4 modül`,
+    win: t => `BOMBA İMHA EDİLDİ · kalan süre ${t}`,
+    boom: s => "BOOM! " + (s === "TIME" ? "Süre bitti." : "Hata hakkı bitti."),
+    log: "Olaylar", abort: "Oyunu iptal et", confirm: "Oyun iptal edilsin mi? Bomba menüye döner.",
+    off: "Pi'yi kapat", offask: "Raspberry Pi kapatılsın mı? Bu sayfa da kapanır.",
+    offdone: "Pi kapanıyor. Pi'deki yeşil ışık tamamen sönünce (yaklaşık 20 sn) gücü kesebilirsin.",
+    pot1: "POT ONAYI", pot2: "İmhacı potları onayladı",
+    pot3: h => `Gönderildiği andaki hata sayısı: <b>${h}</b>. Kendi hesabınla karşılaştır.`,
+    yes: "Onayla", no: "Reddet",
+    ev: {
+      menu: () => "Bomba açıldı (menü)", yeni: a => `Yeni oyun: ${a.dk} dk, ${a.hak}. hatada patlar`,
+      resend: () => "PIC bilgileri yeniden istedi", hata: (a, M) => `HATA: ${M[a.mod] || a.mod} (${a.n}/${a.hak})`,
+      cozuldu: (a, M) => `Çözüldü: ${M[a.mod] || a.mod}`, pot: () => "Pot onayı bekleniyor",
+      win: () => "BOMBA İMHA EDİLDİ", boom: a => "BOOM! " + (a.sebep === "TIME" ? "Süre bitti" : "Hata hakkı bitti"),
+      pong: () => "PIC cevap verdi", karar: a => a.onay ? "Rehber onayladı" : "Rehber reddetti",
+      iptal: () => "Oyun iptal edildi",
+    },
+  },
+  en: {
+    mods: {KAB: "Wires", BTN: "The Button", SIM: "Simon", POT: "Triple Pot"},
+    state: {menu: "menu", hazirlik: "arming", oyun: "live", bitti: "over"},
+    lost: "No signal from the bomb (connection?)",
+    noserver: "Cannot reach the expert server.",
+    menu: "Bomb is in its menu: the game starts when the Defuser presses the white button.",
+    prep: "Arming the bomb… 3, 2, 1",
+    play: (h, c) => `Game on · ${h} strike${h === 1 ? "" : "s"} · ${c}/4 modules`,
+    win: t => `BOMB DEFUSED · time left ${t}`,
+    boom: s => "BOOM! " + (s === "TIME" ? "Time ran out." : "Too many strikes."),
+    log: "Events", abort: "Abort game", confirm: "Abort the game? The bomb returns to its menu.",
+    off: "Shut down Pi", offask: "Shut down the Raspberry Pi? This page will stop too.",
+    offdone: "Pi is shutting down. Unplug it once its green light is off for good (about 20 s).",
+    pot1: "POT CHECK", pot2: "The Defuser confirmed the knobs",
+    pot3: h => `Strikes when sent: <b>${h}</b>. Compare with your own calculation.`,
+    yes: "Approve", no: "Reject",
+    ev: {
+      menu: () => "Bomb powered on (menu)", yeni: a => `New game: ${a.dk} min, explodes on strike ${a.hak}`,
+      resend: () => "PIC asked for the data again", hata: (a, M) => `STRIKE: ${M[a.mod] || a.mod} (${a.n}/${a.hak})`,
+      cozuldu: (a, M) => `Disarmed: ${M[a.mod] || a.mod}`, pot: () => "Waiting for pot check",
+      win: () => "BOMB DEFUSED", boom: a => "BOOM! " + (a.sebep === "TIME" ? "Time ran out" : "Too many strikes"),
+      pong: () => "PIC answered", karar: a => a.onay ? "Expert approved" : "Expert rejected",
+      iptal: () => "Game aborted",
+    },
+  },
+};
+let lang = "tr";
+try { lang = localStorage.getItem("ktane-lang") || "tr"; } catch (e) {}
+const $ = id => document.getElementById(id);
+const mmss = s => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+let busy = false, last = null;
+
+function setLang(l) {
+  lang = l;
+  try { localStorage.setItem("ktane-lang", l); } catch (e) {}
+  document.body.classList.toggle("en", l === "en");
+  document.documentElement.lang = l;
+  $("btn-tr").classList.toggle("on", l === "tr");
+  $("btn-en").classList.toggle("on", l === "en");
+  const t = T[l];
+  $("t-log").textContent = t.log; $("abort").textContent = t.abort; $("kapat").textContent = t.off;
+  $("t-pot1").textContent = t.pot1; $("t-pot2").textContent = t.pot2;
+  $("t-yes").textContent = t.yes; $("t-no").textContent = t.no;
+  if (last) draw(last);
+}
+
+function draw(d) {
+  last = d;
+  const t = T[lang];
+  $("timer").textContent = d.durum === "menu" ? "--:--" : mmss(d.kalan);
+  $("timer").classList.toggle("urgent", d.durum === "oyun" && d.kalan <= 30);
+  const n = Math.max(0, d.hak - 1);
+  $("strikes").innerHTML = Array.from({length: n}, (_, i) => `<span class="${i < d.hata ? "x" : ""}">${i < d.hata ? "X" : ""}</span>`).join("");
+  $("mods").innerHTML = ["KAB", "BTN", "SIM", "POT"].map(k => `<span class="mod ${d.cozulen.includes(k) ? "ok" : ""}">${d.cozulen.includes(k) ? "✓ " : ""}${t.mods[k]}</span>`).join("");
+
+  const b = $("banner");
+  b.className = "banner";
+  if (!d.baglanti && d.durum === "oyun") { b.classList.add("warn"); b.textContent = t.lost; }
+  else if (d.durum === "menu") b.textContent = t.menu;
+  else if (d.durum === "hazirlik") b.textContent = t.prep;
+  else if (d.durum === "oyun") b.textContent = t.play(d.hata, d.cozulen.length);
+  else if (d.sonuc === "WIN") { b.classList.add("win"); b.textContent = t.win(mmss(d.kalan)); }
+  else { b.classList.add("boom"); b.textContent = t.boom(d.sebep); }
+  $("state").textContent = t.state[d.durum] || d.durum;
+
+  $("log").innerHTML = d.olaylar.map(o => `${o.t}  ${(t.ev[o.k] || (() => o.k))(o.a || {}, t.mods)}`).join("<br>");
+
+  if (d.pot) {
+    [$("p1").textContent, $("p2").textContent, $("p3").textContent] = d.pot.p;
+    $("t-pot3").innerHTML = t.pot3(d.pot.hata);
+    $("pot").classList.add("on");
+  } else $("pot").classList.remove("on");
+}
+
+let kapandi = false;
+async function poll() {
+  if (kapandi) return;
+  try {
+    const r = await fetch("/api/durum", {cache: "no-store"});
+    draw(await r.json());
+  } catch (e) {
+    $("banner").className = "banner warn";
+    $("banner").textContent = T[lang].noserver;
+  }
+  setTimeout(poll, 500);
+}
+
+document.querySelectorAll("#pot button").forEach(btn => btn.addEventListener("click", async () => {
+  if (busy) return;
+  busy = true;
+  await fetch("/api/pot", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({onay: btn.dataset.onay === "1"})});
+  $("pot").classList.remove("on");
+  busy = false;
+}));
+$("abort").addEventListener("click", async () => {
+  if (confirm(T[lang].confirm)) await fetch("/api/iptal", {method: "POST"});
+});
+$("kapat").addEventListener("click", async () => {
+  if (!confirm(T[lang].offask)) return;
+  try {
+    const r = await (await fetch("/api/kapat", {method: "POST"})).json();
+    if (!r.ok) { alert(r.hata); return; }
+  } catch (e) { return; }
+  kapandi = true;
+  $("banner").className = "banner warn";
+  $("banner").textContent = T[lang].offdone;
+});
+$("btn-tr").addEventListener("click", () => setLang("tr"));
+$("btn-en").addEventListener("click", () => setLang("en"));
+
+setLang(lang);
+poll();
+</script>
+</body>
+</html>
