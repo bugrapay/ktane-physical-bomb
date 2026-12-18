@@ -1,5 +1,7 @@
 # Keep Talking and Nobody Explodes: a physical version
 
+*[Türkçe](README.tr.md)*
+
 A real, hold-in-your-hands version of the video game *Keep Talking and Nobody Explodes*, built with a **PIC16F887** (EasyPIC 5 board) and a **Raspberry Pi 4**.
 
 One player (the **Defuser**) sees the box. The other (the **Expert**) sees only the manual, on a phone or tablet. They have to talk to solve four modules before the timer runs out.
@@ -66,3 +68,7 @@ Then open `http://localhost:5000`. The Raspberry Pi setup is described in [raspb
 Made by Buğra Apay.
 
 Inspired by [Keep Talking and Nobody Explodes](https://keeptalkinggame.com/) by Steel Crate Games. The module rules are adapted from the game's bomb defusal manual. This is a student project and is not affiliated with or endorsed by Steel Crate Games.
+
+## License
+
+[MIT](LICENSE), for the code, documentation and enclosure files made for this project. The game's name and its module rules belong to Steel Crate Games and are not covered.
